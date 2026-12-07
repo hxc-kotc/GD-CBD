@@ -21,7 +21,7 @@ Working file, not final. Companion to `MANUSCRIPT_OUTLINE_2026-12-07.md` (the re
 
 ### 1.3 Study Rationale
 
-8. The glucose dendrimer platform has established precedent for CNS/neuroinflammatory delivery, including preferential uptake by activated immune cells at sites of injury or inflammation [Gusdon 2022 mechanism].
+8. The glucose dendrimer platform has established precedent for CNS/neuroinflammatory delivery, including preferential uptake by activated immune cells at sites of injury or inflammation. **Citation check (2026-12-07): don't cite Gusdon 2022 as if it demonstrates this mechanism directly** — it's a clinical trial that cites the uptake mechanism from its own earlier preclinical references (its refs 12, 14, 16, 18-20) and offers only indirect, hedged clinical support (PK consistency + a dose-sparing efficacy argument, explicitly "probably" responsible, not proven). Cite those underlying preclinical papers for the mechanism itself; Gusdon 2022 is fine to cite separately for the clinical dose-sparing consistency argument specifically.
 9. A CB2 agonist strategy is only as good as CB2 being a relevant target at the site of insult. Existing literature on CB2 upregulation after injury is fragmentary but not absent — Sujatha was explicit this is not a go/no-go gate for the paper ("if you're able to get literature evidence that CB2 goes up, then it's fine"). This paper aims to add its own direct evidence across several systems, strengthening rather than replacing the literature case — **do not word this as already-demonstrated fact; as of the last check, none of the CB2-overexpression stains/blots had actually been run yet.**
 10. Hypothesis: a single dose of GD-CBD, by resolving CBD's solubility limitation and engaging a receptor upregulated at the injury site itself, will produce a more potent and more durable effect than free CBD.
 11. Tested in two deliberately distinct, acute injury models — flank-incision pain (this paper's own cohorts) and pilocarpine-induced status epilepticus (collaborator data) — as two worked examples of the same mechanism, not two halves of a combined development program.
@@ -44,8 +44,8 @@ Both arms get: CB2-overexpression evidence (stain/blot, not yet run as of last c
 ### 2.1 Synthesis and Characterization
 
 1. GD-CBD synthesized by CuAAC ("click") conjugation of CBD-PEG4-azide to GD2-acetylene, per the chemist's own real synthesis scheme.
-2. CBD loading by 1H NMR: Batch 4, 11% [confirmed 2026-11-23]. Not the 10% placeholder or the unrelated 12.5% R01-proposal figure.
-3. Size (DLS), zeta potential, purity (HPLC/MS) once final for Batch 4.
+2. CBD loading by 1H NMR: Batch 4, 11% [confirmed 2026-11-23]. Not the 10% placeholder or the unrelated 12.5% R01-proposal figure. **Report loading both ways, per Sharma 2024's convention**: wt% AND molecules-of-drug-per-dendrimer (their GD2-VPA: "6 wt%... ~7-8 molecules of VPA attached," both from the same NMR integration) — don't give only the wt% number.
+3. Size (DLS), zeta potential, purity (HPLC/MS) once final for Batch 4. **Template from Sharma 2024 (same lab, same platform) for exactly how to report this:** MALDI-TOF calculated-vs-found mass pairs at every synthetic intermediate, not just the final conjugate; HPLC purity % + retention time per compound; DLS/zeta with exact concentrations stated (0.5 mg/mL for size, 0.2 mg/mL in 10 mM NaCl for zeta, triplicate). One dedicated 4-panel characterization figure for the final conjugate (size/zeta/MW/purity), synthesis-intermediate characterization kept in the synthesis subsections.
 4. GD-Cy5 is a separate compound from GD-CBD — dendrimer alone, Cy5-labeled, biodistribution only. Keep distinct in text.
 5. Release kinetics — confirm whether the full multi-day curve was actually run on Batch 4 before the final cohort's surgery (as of 2026-11-23 it had not been).
 6. OPEN: vehicle composition. GD-CBD in plain sterile saline, no cosolvent (confirmed against the 2025-06 V20 solution-prep request). Free CBD/vehicle-control cosolvent given verbally as 10% DMSO + 2% Tween-80 — never backed by a written source. Get the actual record before drafting this sentence.
@@ -86,6 +86,7 @@ Both arms get: CB2-overexpression evidence (stain/blot, not yet run as of last c
 
 ### 2.x Status Epilepticus / Seizure Model (collaborator's data) — added 2026-12-07, was missing from the first Methods pass
 
+0. **Check this with the collaborator first (2026-12-07 addition): Sharma 2024 (GD2-VPA, this same lab) uses the exact same pilocarpine/scopolamine protocol family** — scopolamine methyl nitrate 2 mg/kg IP, pilocarpine 280-300 mg/kg IP 30 min later, treatment 15 min after that, full Racine 0-6 scale (reproduced verbatim in their Methods 2.5.3), 180 min recording, blinded scoring. **This may literally be the same protocol your collaborator is running** — if so, cite Sharma 2024 directly for Methods instead of reconstructing from the figure captions, and match their Racine-scale description verbatim rather than redescribing it.
 1. This subsection should be drafted with the collaborator, not reconstructed independently — it's their model, cohort, and protocol.
 2. Model: pilocarpine-induced status epilepticus (mecp2 background), per the collaborator's CRS 2025 conference data.
 3. Dosing/recording timeline: methyl scopolamine pretreatment, pilocarpine 30 min later, then saline/free CBD/GD-CBD 15 min after, 120 min video recording and scoring.
@@ -112,7 +113,7 @@ Both arms get: CB2-overexpression evidence (stain/blot, not yet run as of last c
 1. Report Batch 4's confirmed properties: 11% CBD loading (1H NMR), plus size/zeta/purity once those specific Batch 4 numbers are finalized — don't carry over an older batch's numbers as if they're Batch 4's.
 2. CB2 functional potency: GD-CBD ~6-fold more potent than free CBD on a drug-equivalent basis, with more concentration points added since the first pass.
 3. Two in vitro systems, both reporting CB2 upregulation plus an inflammatory efficacy readout: LPS-activated microglia, and glutamate-injured HT-22 neurons.
-4. Liver microsomal stability (free CBD vs. GD-CBD) — hold this sentence until the actual assay data are in hand.
+4. Liver microsomal stability (free CBD vs. GD-CBD) — hold this sentence until the actual assay data are in hand. **Caution from Porterfield/Sharma 2023 (galactose-dendrimer liver paper, read 2026-12-07): that paper has no microsomal stability assay at all, and its liver story is active ASGPR receptor-mediated hepatocyte targeting via galactose — a mechanism glucose-dendrimer (GD-CBD's platform) does not share.** Don't let this section's framing borrow any hepatocyte-targeting language from that paper; this is a passive metabolic stability comparison, a different claim entirely.
 5. Release kinetics — report once confirmed the full multi-day curve was actually run on Batch 4 before the final cohort's surgery.
 
 ### 3.2 Validation of the Flank-Incision Model
@@ -144,8 +145,8 @@ Both arms get: CB2-overexpression evidence (stain/blot, not yet run as of last c
 2. State the pain result's real strength once the actual exact-rank-test result is in.
 
 ### 4.2 Mechanism Insights
-3. Lead with CB2 overexpression after insult — hedged as this paper's own supporting evidence, not settled literature fact — plus the solubility/formulation story.
-4. Option A: dendrimer as a delivery vehicle that happens to also potentiate target engagement. Option B: the dendrimer changes what CBD does, not just how it's delivered (leans on the 6-fold potency shift). B is the stronger claim and needs the repeated CB2 binding curve to be airtight first.
+3. Lead with CB2 overexpression after insult — hedged as this paper's own supporting evidence, not settled literature fact — plus the solubility/formulation story. **Evidentiary gap worth flagging to Sujatha, not fixing by drafting around it:** Sharma 2024 (same lab, GD2-VPA) doesn't just assert its uptake mechanism, it experimentally demonstrates it — activity-dependence, pharmacological transporter blockade, and a negative-control dendrimer that shows no uptake. Nothing of that rigor is currently planned for GD-CBD's CB2 story; worth knowing that's the lab's own bar before deciding how strongly to claim the mechanism.
+4. **Revised per lab house convention (Sah 2023, Sharma 2024 — both frame the dendrimer strictly as a targeting/delivery vehicle, never as independently bioactive):** don't frame this as "the dendrimer changes what CBD does." The house-consistent version of the potency claim is **potency gain via targeted local bioavailability** — conjugation concentrates CBD at the site where CB2 is upregulated, which is why less drug produces more effect, not because the dendrimer itself has pharmacological activity. State the 6-fold potency shift this way, benchmarked against equimolar free CBD (Sah 2023's own phrasing: "more potent and efficacious when compared to the equivalent amount of the free drug" is a direct, reusable template).
 
 ### 4.3 Clinical Translation Potential
 5. Constrain to what's already public (2025 CRS abstract, patent filed).
@@ -153,6 +154,7 @@ Both arms get: CB2-overexpression evidence (stain/blot, not yet run as of last c
 7. State only the advantages actually shown: solubility, potency, (pending) duration.
 
 ### 4.4 Study Limitations
+0. **Structure option, added 2026-12-07:** this lab's own papers (Sah 2023, Sharma 2024) don't use a dedicated "Limitations" heading — they interleave strengths and limitations under a forward-looking section like "Potential for clinical translation and challenges," each caveat paired immediately with what future work would resolve it. Option A: keep a dedicated Limitations heading (more conventional for a pain-journal audience). Option B: match house style with an interleaved "challenges and future directions" framing. Not mine to pick.
 8. Small n; one independent new preparation as the replication test.
 9. No in vivo dendrimer-only control — claim narrowed to "GD-CBD vs. vehicle and free CBD," never "CBD is the active component."
 10. Single sex (female), estrous phase untracked.

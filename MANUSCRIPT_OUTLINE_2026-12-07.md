@@ -10,6 +10,8 @@ This is a skeleton for section-by-section sentence outlines, not prose. Full pro
 
 ## Title / framing — RESOLVED 2026-12-07: CB<sub>2</sub>-first
 
+**Validated against lab precedent (2026-12-07):** Sharma 2024 (same lab, GD2-VPA) titles itself around platform+mechanism — "glucose-dendrimer based therapeutic targeting hyperexcitable neurons in neurological disorders" — not around the specific drug, model, or indication (pilocarpine/VPA/epilepsy never appear in the title). Abstract follows a problem → gap → platform/approach → mechanism finding (hedged) → application + result → platform-generalization arc, with the specific indication saved for a closing sentence or separate impact statement, not the title. CB2-first is consistent with this house pattern, not just this paper's own reframing.
+
 Original title: *"A single post-operative dose of glucose dendrimer-cannabidiol provides significant and durable pain relief."* This framed the paper as a pain paper. The 2026-11-02 session reframed it: **"this is a CBD paper, not a pain paper."** **Decision (2026-12-07): the title and framing lead with the CB<sub>2</sub>-receptor/formulation story**, not pain. Pain (and seizures) are worked examples of that mechanism, not the paper's premise. Draft title language accordingly — exact wording still needed, but the ordering (CB<sub>2</sub>/formulation first, indications second) is settled.
 
 ---
