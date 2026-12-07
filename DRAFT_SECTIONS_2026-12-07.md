@@ -70,12 +70,12 @@ Both arms get: CB2-overexpression evidence (stain/blot, not yet run as of last c
 16a. Baseline is the **average of the pre-surgery readings, not the max** — a deliberate choice: "average will be better... the max might just give us a false value." Missing from the draft until today; needs to be stated this way in Methods, not left implicit.
 16b. **Duration caveat, don't overclaim:** Sujatha's read of the existing data is "it doesn't last up to 168, it lasts up to 120 hours is probably what we're going to have to say." The AUC window stays 24-168h (prespecified), but any sentence describing how long the effect "lasts" should say ~120h, not imply it holds through the full 168h window.
 17. 50% threshold via bioapps.shinyapps.io/von_frey_app, "Exact" delta setting — calibrated against this cohort's own computed values, zero mismatches across 95 check points.
-18. OPEN: ropivacaine validation dose/volume. Outline and a separate paper draft both say 200 uL; the raw data file for this exact validation is named "400 uL." Unresolved — do not pick one without checking.
+18. RESOLVED 2026-12-07: ropivacaine 0.25%, 200 uL per side, injected on both sides of the incision (400 uL total). Reconciles the "200 vs 400" conflict — the manuscript documents (200 uL) and the raw V21 file ("400 uL") were describing the per-side dose and the total volume, not disagreeing.
 
 **Tissue collection**
 19. Skin excised, fixed in 10% NBF, currently in 70% ethanol long-term storage (as of 2026-12-07).
 20. Paraffin-embed, section, H&E, standard.
-21. OPEN: IHC injury marker for quantification still unnamed anywhere in this project.
+21. OPEN, suggestion offered 2026-12-07: **CD68 (pan-macrophage)** — directly tests the paper's own existing claim ("reduced inflammatory profiles in GD-CBD group"), routine antibody. Alternates: Iba1 (closer to the CB2-overexpression panels elsewhere) or MPO (if an early/acute-specific neutrophil window is wanted instead of the broader macrophage signal). Still needs the user/PI's actual choice.
 
 ### 2.3 Biodistribution — rebuilt, not the September design
 

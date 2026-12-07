@@ -8,11 +8,9 @@ This is a skeleton for section-by-section sentence outlines, not prose. Full pro
 
 ---
 
-## Title / framing — OPEN, needs a decision before anything else
+## Title / framing — RESOLVED 2026-12-07: CB<sub>2</sub>-first
 
-Original title: *"A single post-operative dose of glucose dendrimer-cannabidiol provides significant and durable pain relief."* This frames the paper as a pain paper. The 2026-11-02 session explicitly reframed it: **"this is a CBD paper, not a pain paper."** GD-CBD's claim is being a better-delivered CB<sub>2</sub> agonist than free CBD; incision pain and seizures are two example indications, not two halves of a pain-development program.
-
-**Decision needed:** does the title change to foreground the CB<sub>2</sub>/formulation story, with pain as an example, or stay pain-first with the framing shift confined to the Discussion? Not mine to pick — flagging so it's decided deliberately rather than drifting.
+Original title: *"A single post-operative dose of glucose dendrimer-cannabidiol provides significant and durable pain relief."* This framed the paper as a pain paper. The 2026-11-02 session reframed it: **"this is a CBD paper, not a pain paper."** **Decision (2026-12-07): the title and framing lead with the CB<sub>2</sub>-receptor/formulation story**, not pain. Pain (and seizures) are worked examples of that mechanism, not the paper's premise. Draft title language accordingly — exact wording still needed, but the ordering (CB<sub>2</sub>/formulation first, indications second) is settled.
 
 ---
 
@@ -57,8 +55,8 @@ Post-op pain epidemiology/limitations stays, but is no longer the paper's centra
 - Surgical procedure: **KEEP.**
 - **REVISED — treatment groups and n:** not "3, 10, 30 mg/kg CBD + 3 mg/kg GD-CBD, 3 cohorts, n=6-9." The actual, final design: 3 mg/kg CBD-equivalent only, three arms (GD-CBD / free CBD / vehicle), **4/3/2 split**, pooled across V12 (Dec 2024), V13 (Jan 2025, no free-CBD arm), and V25 (Nov 2026, the new cohort) — plus V20's free-CBD arm specifically disclosed into the pool (2026-11-23 partial reopening of the 2026-10-14 disclosure-scope decision). V20's own other arms stay undisclosed. State this pooling precisely; it is not "3 cohorts" in the simple sense the old outline implies.
 - **REVISED — behavioral timepoints.** Not "daily for 7 days." Actual: baseline (2 days pre-surgery), ~2h and ~4.5h on surgery day (**no 6h reading** — verified directly against the V12/V13 raw files, 2026-11-24), then roughly daily from ~22-24h through ~168h, with each cohort's exact hours varying slightly (V12/V13/V25 all tested on slightly different grids).
-- **OPEN — ropivacaine validation dose.** September outline says 200 µL; the raw data file for this exact validation (V21) is literally named "400 uL of 0.25%." Two independent manuscript-facing documents (the paper draft and this outline) both say 200 µL; the raw file says 400. Never resolved in this project. Must be settled before Methods describes it either way.
-- Tissue collection: **KEEP** structurally (NBF fixation → paraffin → H&E), status as of 2026-12-07: skin tissue collected, currently in 70% ethanol for long-term storage. **OPEN: the IHC injury marker for quantification is still unnamed anywhere in this project.** Needs deciding before sectioning.
+- **RESOLVED 2026-12-07 — ropivacaine validation dose.** 0.25% ropivacaine, **200 µL per side, both sides of the incision (400 µL total).** Reconciles rather than picks a side: the manuscript documents (200 µL) and V21's raw filename ("400 uL") were both correct, describing the per-side dose and the total volume respectively.
+- Tissue collection: **KEEP** structurally (NBF fixation → paraffin → H&E), status as of 2026-12-07: skin tissue collected, currently in 70% ethanol for long-term storage. **OPEN, suggestion offered: CD68 (pan-macrophage)**, alternates Iba1/MPO — see Methods draft for reasoning. User's actual choice still needed before sectioning.
 
 ### 2.6 Statistical Analysis — **MAJOR CONFLICT, flag loudly, do not draft from either side alone**
 The September outline's stats plan (one-way ANOVA + Tukey HSD on AUC; a linear mixed model with group×time interaction; Tukey HSD pooled across timepoints — all parametric) **does not match** the frozen publication plan's actual prespecified primary analysis: an **exact, rank-based test**, GD-CBD vs. vehicle, within cohort, pooled across cohorts with cohort as a stratum, with a **replication criterion** (AUC ratio ≥2, one-sided exact test p≤0.05 — which at 4 GD-CBD vs. 3 vehicle requires every GD-CBD animal to outperform every vehicle animal).
