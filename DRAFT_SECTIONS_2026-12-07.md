@@ -103,3 +103,84 @@ Both arms get: CB2-overexpression evidence (stain/blot, not yet run as of last c
 30. If a parametric model (LMM/ANOVA) is kept as a descriptive supplement, label it explicitly secondary/exploratory, not equal-standing to the prespecified primary test.
 
 **Three items flagged OPEN above (#6 vehicle, #18 ropivacaine, #26/27 stats window+test) are factual claims for a Methods section, currently unverified. Resolve before drafting those specific sentences.**
+
+---
+
+## 3. Results
+
+### 3.1 Characterization of GD-CBD Conjugate
+1. Report Batch 4's confirmed properties: 11% CBD loading (1H NMR), plus size/zeta/purity once those specific Batch 4 numbers are finalized — don't carry over an older batch's numbers as if they're Batch 4's.
+2. CB2 functional potency: GD-CBD ~6-fold more potent than free CBD on a drug-equivalent basis, with more concentration points added since the first pass.
+3. Two in vitro systems, both reporting CB2 upregulation plus an inflammatory efficacy readout: LPS-activated microglia, and glutamate-injured HT-22 neurons.
+4. Liver microsomal stability (free CBD vs. GD-CBD) — hold this sentence until the actual assay data are in hand.
+5. Release kinetics — report once confirmed the full multi-day curve was actually run on Batch 4 before the final cohort's surgery.
+
+### 3.2 Validation of the Flank-Incision Model
+6. Baseline thresholds across V12, V13, V25 — report consistency, not a generic n.
+7. Ropivacaine (0.25%, 200 uL/side, 400 uL total) confirms ongoing sensitization at the final test — settled protocol detail.
+
+### 3.3 GD-CBD Efficacy — the paper's central result
+8. Report as a two-stage claim. Exploratory look (done): V25's % of baseline time course shows GD-CBD separating from vehicle/free CBD, shape consistent with V12/V13. Real analysis (not yet done): per-animal AUC, 24-168h, exact one-sided rank-based test, pooled with cohort as a stratum. Don't let the exploratory look stand in for the real test.
+9. Replication/success criterion once the real test runs: AUC ratio >=2, p<=0.05 one-sided; at 4 GD-CBD vs 3 vehicle, every GD-CBD animal must beat every vehicle animal.
+10. Secondary slope — pending the two-point-vs-regression decision with Sujatha.
+11. Duration: ~120h is the real window, not the full 168h AUC window.
+12. Free-CBD comparator pooled across V12, V20 (one arm only), V25 — state explicitly; V13 never had a free-CBD arm.
+
+### 3.4 Biodistribution
+13. GD-Cy5 qualitative localization, DRG neurons/glia, no quantification — hold this subsection until tissue existence is confirmed.
+
+### 3.5 Histological Assessment
+14. H&E across arms — morphology, inflammatory infiltration, suture-site response.
+15. IHC quantification — report once the marker (CD68 suggested; alternates Iba1, MPO) is chosen and stained.
+
+### 3.6 Epilepsy (collaborator's data)
+16. Collaborator's 8-panel dataset: seizure duration/severity reduction, improved 48h survival; n stated as not final.
+17. Keep the 30 vs 3 mg/kg dose difference visible in Results, not only in Methods.
+
+## 4. Discussion
+
+### 4.1 Summary of Main Findings
+1. Lead with the CB2/formulation claim, not a pain claim.
+2. State the pain result's real strength once the actual exact-rank-test result is in.
+
+### 4.2 Mechanism Insights
+3. Lead with CB2 overexpression after insult — hedged as this paper's own supporting evidence, not settled literature fact — plus the solubility/formulation story.
+4. Option A: dendrimer as a delivery vehicle that happens to also potentiate target engagement. Option B: the dendrimer changes what CBD does, not just how it's delivered (leans on the 6-fold potency shift). B is the stronger claim and needs the repeated CB2 binding curve to be airtight first.
+
+### 4.3 Clinical Translation Potential
+5. Constrain to what's already public (2025 CRS abstract, patent filed).
+6. Option A: lead with post-op pain (opioid-sparing framing, large population). Option B: lead with the platform itself — CB2-agonist delivery, pain and seizures as two proofs of concept. B is more consistent with the "CB2 paper, not pain paper" reframing — your and Sujatha's call.
+7. State only the advantages actually shown: solubility, potency, (pending) duration.
+
+### 4.4 Study Limitations
+8. Small n; one independent new preparation as the replication test.
+9. No in vivo dendrimer-only control — claim narrowed to "GD-CBD vs. vehicle and free CBD," never "CBD is the active component."
+10. Single sex (female), estrous phase untracked.
+11. Single dose (3 mg/kg); 10/30 mg/kg out of scope.
+12. Hepatotoxicity, hemocompatibility/complement, locomotor/sedation — none assessed; check whether terminal serum was banked before writing off hepatotoxicity.
+13. Cross-species markers (epilepsy tissue mouse, pain tissue rat) if drawn anywhere.
+14. Batch-history disclosure is partial by deliberate choice (V12/V13/V20-partial/V25 only) — a decision, not an oversight.
+15. The plan's existing "ACN vehicle" limitation sentence is stale — needs rewriting once vehicle composition is confirmed.
+16. Oxidation state (HU-331) not fully analytically resolved.
+
+### 4.5 Future Directions
+17. Chronic pain modalities, other indications for the platform, mechanistic follow-up (HT-22/microglia as a bridge), dose-response, IND-enabling path.
+
+## 5. Conclusions
+18. One paragraph: (1) GD-CBD overcomes CBD's two real limitations (solubility, modest CB2 potency) in one conjugate; (2) demonstrated in two independent acute-injury models; (3) novel contribution = CB2-targeted delivery platform, not a pain-specific claim.
+
+## References
+19. 30-50 refs typical. Populate from the literature-check findings on file (free-CBD dose-response inverted-U; estrous-phase dependence; no published dendrimer-CBD pain paper; no published DRG biodistribution for glucose dendrimers) plus the four comparator papers in hand (Sharma 2024, Sah 2023, Gusdon 2022, Porterfield/Sharma 2023, all in `literature/comparator_papers/`) and whatever else gets sent.
+
+## Figures and Tables
+Fig 1 (chemistry — real synthesis scheme; panel e cut; liver-stability data needs a home here once it exists). Fig 2 (in vitro — two systems now, microglia + HT-22). Fig 3 (epilepsy, collaborator's real 8-panel, n not final). Fig 4 (pain efficacy, panel g = slope, method pending). Fig 5 (cut). Fig 6 (biodistribution — on hold pending tissue confirmation). Unnumbered CB2-overexpression cross-model panel. Table S1 (V12/V13/V20-partial/V25).
+
+## Status of open items as of 2026-12-07
+1. Title/framing — RESOLVED: CB2-first.
+2. Vehicle composition (free CBD/vehicle) — still checking.
+3. Ropivacaine dose — RESOLVED: 200 uL/side, 400 uL total.
+4. Secondary slope method — still checking with Sujatha.
+5. IHC injury marker — suggested CD68 (alternates Iba1, MPO), pending final choice.
+6. Biodistribution tissue — still unconfirmed.
+
+Outline is now complete start to finish. Also published as a Claude Docs artifact: https://claude.ai/artifact/XEWsyztW9w3DjpdUH3wUgq
