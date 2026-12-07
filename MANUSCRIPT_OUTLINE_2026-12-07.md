@@ -74,7 +74,8 @@ The September outline's stats plan (one-way ANOVA + Tukey HSD on AUC; a linear m
 ### 3.1 Characterization of GD-CBD Conjugate — **REVISED**
 - Physicochemical properties, formulation advantages, release kinetics: **KEEP**, update numbers to Batch 4's real values (11% loading; release-curve status still pending as of 2026-11-23 — confirm it was actually run before surgery before citing a release profile).
 - **REVISED:** CB<sub>1</sub>/CB<sub>2</sub> binding → **CB<sub>2</sub> only.** Real number: ~6-fold more potent than free CBD, drug basis, THC as nanomolar positive control, more concentration points added since 2026-11-02.
-- Cellular uptake/anti-inflammatory activity: **REVISED** — microglia only (not macrophages, explicitly decided against scattering across both cell types), one species, one MSD plate.
+- Cellular uptake/anti-inflammatory activity: **REVISED, corrected again 2026-12-07** — **two systems, not one**: microglia (not macrophages — explicitly decided against scattering, "pick just one... the microglia would be right") AND HT-22 neurons, glutamate-injured, a separate second system Sujatha kept ("you could just do inflammatory for both of them"). A draft pass this session had collapsed this to "microglia only" — caught by independent audit against the raw transcript; both systems are real content. One species, one MSD plate for the cytokine readout.
+- **NEW, missing until 2026-12-07:** liver microsomal metabolic stability (free CBD vs. GD-CBD) — kept explicitly by Sujatha, framed as stability not toxicity. No figure/section currently houses this; needs a home (likely Figure 1 formulation content) and the actual assay protocol before it can be drafted.
 
 ### 3.2 Validation of Refined Flank Incision Model — **REVISED**
 Baseline characteristics across cohorts: now a real, named set — V12, V13, V25 (plus V20's free-CBD arm for that one comparator only). Not generic "n=2-3 across X cohorts."

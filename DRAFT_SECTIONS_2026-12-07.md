@@ -22,13 +22,24 @@ Working file, not final. Companion to `MANUSCRIPT_OUTLINE_2026-12-07.md` (the re
 ### 1.3 Study Rationale
 
 8. The glucose dendrimer platform has established precedent for CNS/neuroinflammatory delivery, including preferential uptake by activated immune cells at sites of injury or inflammation [Gusdon 2022 mechanism].
-9. A CB2 agonist strategy is only as good as CB2 being a relevant target at the site of insult — existing literature on CB2 upregulation after injury is fragmentary, so this paper provides its own evidence: CB2 overexpression is shown directly in three systems (LPS-activated microglia, DRG after incision, neurons after status epilepticus).
+9. A CB2 agonist strategy is only as good as CB2 being a relevant target at the site of insult. Existing literature on CB2 upregulation after injury is fragmentary but not absent — Sujatha was explicit this is not a go/no-go gate for the paper ("if you're able to get literature evidence that CB2 goes up, then it's fine"). This paper aims to add its own direct evidence across several systems, strengthening rather than replacing the literature case — **do not word this as already-demonstrated fact; as of the last check, none of the CB2-overexpression stains/blots had actually been run yet.**
 10. Hypothesis: a single dose of GD-CBD, by resolving CBD's solubility limitation and engaging a receptor upregulated at the injury site itself, will produce a more potent and more durable effect than free CBD.
 11. Tested in two deliberately distinct, acute injury models — flank-incision pain (this paper's own cohorts) and pilocarpine-induced status epilepticus (collaborator data) — as two worked examples of the same mechanism, not two halves of a combined development program.
 
 ---
 
 ## 2. Materials and Methods
+
+### 2.0 In Vitro — TWO cell systems, not one (corrected 2026-12-07, caught by audit)
+
+**This was wrong until today: the draft had collapsed Sujatha's decision down to microglia only.** The actual decision (2026-11-02 session) is two in-vitro systems, each showing CB2 upregulation after insult and each getting an inflammatory efficacy readout:
+1. **Microglia** (LPS-activated) — kept over macrophages, explicitly: "I would not do macrophage and microglia. Pick just one... the microglia would be right."
+2. **HT-22 neurons, glutamate-injured** — a second, separate system: "neuron glutamate injury... CB2 expression is going up in both [cell lines]... you could just do inflammatory for both of them, that's totally fine."
+Both arms get: CB2-overexpression evidence (stain/blot, not yet run as of last check) + an inflammatory efficacy readout. Don't draft "microglia only" anywhere in Methods or Results — both systems are real content.
+
+### 2.0a Liver microsomal metabolic stability — missing entirely until today (caught by audit)
+
+**This has no home anywhere in the drafts and needs one.** Sujatha explicitly kept this as real content: "should we do liver metabolism?" / "Yeah, yeah. Especially CBD." Framed as a **stability** question (how fast GD-CBD vs. free CBD is metabolized), not a toxicity question — don't let it drift into the cut toxicity-figure territory. Add a Methods subsection (liver microsome assay, free CBD vs. GD-CBD) and a Results home for it (likely alongside Figure 1's formulation/stability content, not Figure 4). Needs the actual assay protocol from whoever ran it (Kavi, per the original plan) before this can be drafted past a placeholder.
 
 ### 2.1 Synthesis and Characterization
 
@@ -56,6 +67,8 @@ Working file, not final. Companion to `MANUSCRIPT_OUTLINE_2026-12-07.md` (the re
 **Behavioral assessments**
 15. Von Frey up-down method, medial and lateral sites 3-4mm from incision.
 16. Timepoints: baseline (2 days pre-surgery); ~2h and ~4.5h on surgery day (no 6h reading — checked directly against V12/V13 raw data); then roughly daily ~22-24h through ~168h, grid varies slightly by cohort.
+16a. Baseline is the **average of the pre-surgery readings, not the max** — a deliberate choice: "average will be better... the max might just give us a false value." Missing from the draft until today; needs to be stated this way in Methods, not left implicit.
+16b. **Duration caveat, don't overclaim:** Sujatha's read of the existing data is "it doesn't last up to 168, it lasts up to 120 hours is probably what we're going to have to say." The AUC window stays 24-168h (prespecified), but any sentence describing how long the effect "lasts" should say ~120h, not imply it holds through the full 168h window.
 17. 50% threshold via bioapps.shinyapps.io/von_frey_app, "Exact" delta setting — calibrated against this cohort's own computed values, zero mismatches across 95 check points.
 18. OPEN: ropivacaine validation dose/volume. Outline and a separate paper draft both say 200 uL; the raw data file for this exact validation is named "400 uL." Unresolved — do not pick one without checking.
 
