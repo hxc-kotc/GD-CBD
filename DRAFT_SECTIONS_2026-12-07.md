@@ -218,7 +218,62 @@ Both arms get: CB2-overexpression evidence (stain/blot, not yet run as of last c
 19. 30-50 refs typical. Populate from the literature-check findings on file (free-CBD dose-response inverted-U; estrous-phase dependence; no published dendrimer-CBD pain paper; no published DRG biodistribution for glucose dendrimers) plus the four comparator papers in hand (Sharma 2024, Sah 2023, Gusdon 2022, Porterfield/Sharma 2023, all in `literature/comparator_papers/`) and whatever else gets sent.
 
 ## Figures and Tables
-Fig 1 (chemistry — real synthesis scheme; panel e cut; liver-stability data needs a home here once it exists). Fig 2 (in vitro — two systems now, microglia + HT-22). Fig 3 (epilepsy, collaborator's real 8-panel, n not final). Fig 4 (pain efficacy, panel g = slope, method pending). Fig 5 (cut). Fig 6 (biodistribution — on hold pending tissue confirmation). Unnumbered CB2-overexpression cross-model panel. Table S1 (V12/V13/V20-partial/V25).
+
+**Panel-level design added 2026-12-07. Existing figure numbers preserved deliberately — not renumbered, because Fig 3 is the collaborator's own 8-panel and Fig 5 is a recorded cut. Each panel below is a placeholder: what it plots, against what, with which groups, and what it may not be used to claim. Square brackets mark a value that must come from the raw data, never from a prior summary of it.**
+
+**One ordering decision, yours and Sujatha's, flagged not taken:** as numbered, epilepsy (Fig 3) precedes the pain efficacy result (Fig 4), which inverts the paper's own emphasis — §3.3 is described as the central result and the epilepsy data is a second worked example. Either renumber so pain efficacy is Fig 3, or keep the order and let the Results text carry the emphasis.
+
+### Fig 1 — Synthesis and characterization of GD-CBD
+1. Panel a: the real CuAAC synthesis scheme, GD2-acetylene + CBD-PEG4-azide to GD-CBD, drawn with the acetylene handle count and the drug-arm count labelled **separately** (the precedent papers conflate these — §2.1 item 3b).
+2. Panel b: 1H NMR of the final conjugate with the integration pair used for loading, annotated so [11 wt%] is reconstructable from the figure itself.
+3. Panel c: analytical HPLC trace, purity [%] and retention time [min] printed on the panel.
+4. Panel d: MALDI-TOF of the final conjugate, calculated-vs-found masses printed — this is the element the two GD-Ket papers omit entirely, so it is a cheap differentiator.
+5. Panel e: CUT (recorded decision, retained here so the lettering is not silently reused).
+6. Panel f: DLS size distribution with PDI, stating the distribution type and the measurement concentration on the panel.
+7. Panel g: zeta potential, with concentration, medium and pH on the panel.
+8. Panel h: release kinetics over the full multi-day window — **conditional on the Batch 4 curve existing (§2.1 item 5); if it does not, this panel does not exist and the claim of multi-day release has no figure behind it.**
+9. Microsomal stability has no home yet. Either a panel i here or a panel in Fig 2 — decide once the assay exists (§2.0a), and do not let it sit unplaced through drafting.
+
+### Fig 2 — In vitro: CB2 engagement and cellular uptake, two cell systems
+10. Panel a: CB2 dose-response, GD-CBD vs free CBD, in [microglia]; **the x-axis label must state the basis — conjugate or CBD-equivalent — because that is the claim, not a detail (§1.2 item 6c).**
+11. Panel b: the same in [HT-22], since §2.0 commits to two systems rather than one.
+12. Panel c: binding and functional readouts plotted as **separate panels or separate axes, never merged** — Liyanage 2027 reported a functional potency gain as a binding-affinity gain, which is the exact error available to us (§1.2 item 6d).
+13. Panel d: cellular uptake, GD-CBD vs free CBD, with a non-glucosylated or vehicle-dendrimer comparator if one exists; if none does, say so in the caption rather than letting the panel imply specificity.
+14. The CB2-overexpression cross-model panel stays unnumbered and provisional: as of the last check none of those stains or blots had been run, so this is a placeholder for an experiment, not for a result (§1.3 item 9).
+
+### Fig 3 — Status epilepticus (collaborator's data, their 8-panel as supplied)
+15. Keep the collaborator's panel structure and lettering intact; do not re-cut their figure.
+16. Caption must carry species and sex explicitly — their protocol is mouse while the pain work is rat, and §4.4 item 13 already flags the cross-species read (§2.x items 8 and 10).
+17. n is not final; the caption needs real per-group n before submission, not a range.
+
+### Fig 4 — GD-CBD efficacy in flank incision (the paper's central result)
+18. Panel a: von Frey threshold over the full timecourse, GD-CBD vs vehicle vs free CBD, [n per group], baseline at left.
+19. Panel b: the primary endpoint itself — per-animal AUC [24-168 h] as % of baseline, plotted as individual points with the group summary, not as bars alone.
+20. Panel c: the replication cohort shown as its own stratum, so the pooled result and the per-cohort results are both visible (§2.6 items 27-28).
+21. Panel d: ropivacaine positive control, establishing assay sensitivity.
+22. Panel g: per-animal recovery slope — **method still open (§2.6 item 29), so this is a placeholder whose shape depends on that decision; do not design it further until the method is fixed.**
+23. Statistics annotation convention for this figure: state the test, the sidedness and the n in the caption, and plot individual animals throughout — at [4 vs 3] animals, individual points are the honest presentation and a bar chart is not.
+24. The caption may claim a difference from vehicle. It may not claim dose-response, since a single dose was tested (§2.1 item 7).
+
+### Fig 6 — Biodistribution (ON HOLD)
+25. Blocked on two things, neither of which is a drafting decision: whether the n=3 sections and the no-dendrimer control physically exist (§2.3 item 25), and which tissue is the subject (open item, yours and Sujatha's).
+26. Whichever tissue it is, the design is representative cryosections plus the no-dendrimer negative control, qualitative, no quantification.
+27. Panel structure placeholder: target tissue + negative control side by side, at matched exposure, with the probe named in the caption.
+28. **The probe's identity must be settled before this figure is built** — GD-Cy5 or Cy5-GD-CBD. Three precedent papers all labelled the drug conjugate rather than bare dendrimer (§2.3 item 25e), so whichever ours is, the caption states it explicitly.
+29. Hard constraint on the caption, from the R01 review: this figure supports **localization only, never selectivity or targeting** (§2.3 item 25a). No whole-body comparison exists, so no comparative word may appear.
+
+### Table 1 — Physicochemical characterization of GD-CBD
+30. One row per property: loading (both wt% and molecules per dendrimer), size, PDI, zeta, purity, MW, generation and surface.
+31. **Columns the precedent papers all omit, which is precisely why ours should carry them: units, measurement concentration, medium/buffer, pH, n, dispersion, and the method used for that row.** Liyanage's equivalent table has none of these (§2.1 item 3a).
+32. State MW method explicitly; the precedent tables leave it unstated and one of them prints two different MWs for the same conjugate.
+
+### Table S1 — Batch history
+33. V12 / V13 / V20-partial / V25, with the partial-disclosure scope stated as a deliberate decision rather than left to look like an omission (§4.4 item 14).
+34. V13 has no free-CBD arm — the table must make that visible rather than letting a reader assume a uniform design across batches.
+
+### Figure-wide conventions
+35. Lock every in-text callout against its own caption before submission; both GD-Ket papers misnumber their own panels and one supplement numbers the same table two ways (housekeeping, below).
+36. Pick one dispersion convention per experiment type and state it — SD or SEM — rather than mixing, and say which in every caption (§2.6 item 32).
 
 ## Status of open items as of 2026-12-07
 1. Title/framing — RESOLVED: CB2-first.
