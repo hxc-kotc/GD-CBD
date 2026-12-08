@@ -1,6 +1,19 @@
-# GD-CBD manuscript outline — sentence-level content
+# GD-CBD manuscript outline — write-from draft plan
 
-Items are sentence-level content to be rewritten in the author's own words. Square brackets mark a value that must come from raw data, never from a summary of it. The fully annotated version of this outline — every source quote, every provenance note, the reasoning behind each item — is preserved in git history at commit `b0f337b`: retrieve with `git show b0f337b:DRAFT_SECTIONS_2026-12-07.md`.
+Every section is laid out the same way, so you can draft straight down it:
+
+- **DRAFT NOW** — the sentences, in the order they would appear in the paragraph. Draft down the numbers; drop to an indented sub-bullet only when you need the reason behind a sentence, which is usually the reason a reviewer would push back on it.
+- **GRANT TEXT TO ADAPT** — passages from the R01, quoted verbatim, each classed **LIFT** (usable almost as-is; the note says what minimal change is needed), **ADAPT** (substance reusable, grant framing must change) or **DO NOT LIFT** (with the reason — aims language, forward-looking "we will", significance inflation, or a number whose basis is a specification rather than a measurement).
+- **BLOCKED — DON'T DRAFT YET** — tagged (PI) for Sujatha's or the author's decision, (data) for something answerable from records that exist, (action) for work someone has to do, (collaborator) for the epilepsy arm. Each says what unblocks it.
+- **REFERENCE** appears in a few sections only, where context shapes the wording without being content to draft.
+
+Two conventions throughout. Items are sentence-level content to be rewritten in the author's own words, never prose to paste. **Square brackets mark a value that must come from raw data, never from a summary of it.**
+
+Grant quotes come from `Downloads\Dendrimer papers\Pain R01_v17 (1).docx` and `Pain_R01_v17_CBD_pain_R01_ResearchStrategy_2026-10-15.pdf`, with `Pain_R01_v10_no_references_2026-03-13.pdf` for comparison. **Do not quote `sources/cbd_pain_r01_proposal.md`** — it is a lossy paraphrase of a lossy text extraction, and two errors in an earlier version of this outline came from trusting it.
+
+Cross-references are to sections, not item numbers, so that renumbering a section cannot strand them.
+
+The fully annotated version of this outline — every source quote, every provenance note, the reasoning behind each item — is preserved in git history at commit `b0f337b`: retrieve with `git show b0f337b:DRAFT_SECTIONS_2026-12-07.md`. The pre-restructure content-only version is `1db4c62`.
 
 ---
 
@@ -50,7 +63,7 @@ Carries more weight now that the paper leads on CB2 and formulation.
 6. Barrier three, off-target liability: sedation and hepatotoxicity. The rodent anchor is a high-dose oral study at roughly 700 mg/kg reporting hepatotoxicity and behavioral effects; carry Sujatha's caveat with it ("may be formulation related"), which is what makes this an argument for the conjugate rather than against the payload.
 7. The sharpest single form of the formulation argument: CBD is oil-only, so **there is no IV route**. That, not solubility in the abstract, is what restricts it to oral and transdermal use, and it is what a saline-soluble conjugate unlocks. [the grant does not make this argument — see GRANT TEXT]
 8. GD-CBD raises aqueous solubility by orders of magnitude and, while still a weak CB2 agonist, is a better one than free CBD [magnitude and basis pending — see BLOCKED]. Conjugation addresses the formulation problem and, to a lesser degree, target engagement.
-   - Do not write "changes target engagement": that is a category claim and it contradicts §4.2 item 4. Keep the "weak agonist" hedge and put the number back only once the basis is known.
+   - Do not write "changes target engagement": that is a category claim and it contradicts §4.2. Keep the "weak agonist" hedge and put the number back only once the basis is known.
 9. On where novelty was conceded, so the claim is pitched where it survives review: Reviewer 2 allowed only the glucose chemistry — "Water soluble CBD through dendrimers, although have been attempted, generating a water-soluble through glucose is relatively novel technology" — while writing that "Engineering dendrimers is not novel and has been attempted for several years." A novelty claim resting on "better-delivered CB2 agonist" rather than on the glucose route is claiming the part this reviewer discounted.
 10. The payload choice, drafted as a deliberate rationale and not a defensive aside: a weak, well-tolerated, non-psychoactive plant cannabinoid whose limitation is formulation is a better development candidate than a potent synthetic CB2 agonist.
     - The objection to answer is "why CBD? It's like a nothing drug. It's really weak." The answer: "rather than a synthetic cannabinoid, I think plant extract like this probably, which is a weak agonist and we can improve that, may fly better," with solubility as "what we are completely overcoming" and "it's formulation, but we're also improving the CB2 activity."
@@ -88,7 +101,7 @@ Carries more weight now that the paper leads on CB2 and formulation.
 **BLOCKED — DON'T DRAFT YET**
 
 - (data, blocks items 8 and 4) **Which basis was the ~6-fold potency computed on?** Verify before drafting item 8 either way. The lab's own GD-Ket precedent states its gain "on a conjugate basis" explicitly, attributing it to 7 drug copies per dendrimer; at that valency a >10x conjugate-basis shift is only ~1.4x per drug molecule, so the lab does not claim per-drug enhancement. If GD-CBD's ~6-fold was measured on a conjugate basis and reported as drug-equivalent, the claim is materially wrong. Get the raw CB2 assay output and the molar basis, then state the basis parenthetically in the sentence itself.
-- (data) **The grant flatly contradicts the ~6-fold claim.** v17 p5, verified in the .docx: "Notably, GD-CBD retains comparable CB2 EC50 activity (7.8 μM) to free CBD and significantly increased aqueous and saline solubility (>200 mg/mL) in comparison to free CBD." Equivalence, not superiority. v10 says the same, unchanged between March and October. Three consequences: it is an independent reason to run the basis check above; if the ~6-fold is real and drug-equivalent then v17's sentence is stale and whoever maintains the grant should know; and what v17 argues *instead* of a potency gain is a formulation/exposure argument that sits comfortably with §4.2 item 4.
+- (data) **The grant flatly contradicts the ~6-fold claim.** v17 p5, verified in the .docx: "Notably, GD-CBD retains comparable CB2 EC50 activity (7.8 μM) to free CBD and significantly increased aqueous and saline solubility (>200 mg/mL) in comparison to free CBD." Equivalence, not superiority. v10 says the same, unchanged between March and October. Three consequences: it is an independent reason to run the basis check above; if the ~6-fold is real and drug-equivalent then v17's sentence is stale and whoever maintains the grant should know; and what v17 argues *instead* of a potency gain is a formulation/exposure argument that sits comfortably with §4.2.
   - The grant prints **"7.8 μM"** — verified directly in the v17 .docx XML, which contains the Greek mu at that position, and independently via pypdf and a rendered crop of the PDF page. An earlier note here called it a "7.8 M" unit typo; that was wrong, and wrong in this project's signature way: the "typo" exists only in a lossy text extraction (poppler `pdftotext` silently drops µ, β, ≤, ≥, γ) and in `sources/cbd_pain_r01_proposal.md`, which is a paraphrase of that extraction. Quote the .docx or the rendered PDF, never the conversion. The same loss turned "≤2% residual free CBD" into "2%".
   - 7.8 µM is the **only** CB2 potency number in either grant version, and neither gives the assay, the comparator, or free CBD's own EC50 — so "comparable" has no numeric partner anywhere.
 - (data, blocks item 4's companion sentence) **State the absolute IC50/EC50 values, the assay and the comparator alongside any fold-change.** The NIH/NCCIH panel's objection was to CBD's absolute receptor potency, not to any fold-change: its concerns open with "choice of CBD and its potency in blocking pain receptors," and Reviewer 3 called CBD "a rather poor choice of model drug for this application." A framing matter for the author and Sujatha: the CB2-first reframing moves the paper *toward* that panel's single largest concern rather than away from it.
@@ -118,7 +131,7 @@ Carries more weight now that the paper leads on CB2 and formulation.
 4. Hypothesis: a single dose of GD-CBD, by resolving CBD's solubility limitation and engaging a receptor upregulated at the injury site itself, will produce a more potent and more durable effect than free CBD.
 5. Tested in two deliberately distinct acute injury models — flank-incision pain (this paper's own cohorts) and pilocarpine-induced status epilepticus (collaborator data) — as two worked examples of the same mechanism, not two halves of a combined development program.
 6. Model selection: say why a flank skin-incision model was chosen — quantifiable mechanical hypersensitivity, a standardized injury, and evoked endpoints suitable for repeated measurement. [build from flank literature — see BLOCKED]
-7. Restore the one external dendrimer-analgesia precedent from the June §1.3 as field context for §1.2 item 11 — it is the only non-lab precedent the paper has.
+7. Restore the one external dendrimer-analgesia precedent from the June §1.3 as field context for §1.2 — it is the only non-lab precedent the paper has.
 
 **GRANT TEXT TO ADAPT** (v17 Research Strategy; v10 = the March 2026 version)
 
@@ -318,7 +331,7 @@ Carries more weight now that the paper leads on CB2 and formulation.
 **BLOCKED — DON'T DRAFT YET**
 
 - (data, blocks the whole subsection) **Do the n=3 sections and the negative control physically exist, and where is the tissue?** Unconfirmed as of the last check. Unblocked by §2.2's tissue table.
-- (data) **The probe's identity** — GD-Cy5 or Cy5-GD-CBD. If the material in hand is actually Cy5-GD-CBD, both §2.1 item 8 and this subsection are wrong.
+- (data) **The probe's identity** — GD-Cy5 or Cy5-GD-CBD. If the material in hand is actually Cy5-GD-CBD, both §2.1 and this subsection are wrong.
   - The precedent papers all label the drug conjugate, not the bare dendrimer: Theranostics uses GD-Ket-Cy5 throughout; the Nano Today supplement's scheme shows a dual-labelled construct carrying ~2 Cy5 and ~7 norketamine per dendrimer; Kale 2026's probe is Cy5-GD-Creatine, used for both in vitro uptake and in vivo imaging, with no bare-dendrimer tracer and no dendrimer-only arm anywhere. (Theranostics' Fig 3c caption says "GD-Cy5" where its text says GD-Ket-Cy5 — a caption error, not a second compound.)
   - So "dendrimer alone" is a departure from precedent rather than a continuation. If true, state it as a deliberate choice.
 - (PI) **Which tissue is the subject**, which also gates the figure.
@@ -370,9 +383,9 @@ Carries more weight now that the paper leads on CB2 and formulation.
 
 1. Software and data availability: analyses in Prism 10 and Python, with the raw data and the notebook linked.
    - Both statements are required by most journals, and the precedent papers name their Prism versions. The draft has neither.
-2. Primary endpoint: per-animal AUC over 24-168 h, expressed as % of baseline, computed by trapezoidal integration. Baseline is the average of the three pre-surgery readings (§2.2 item 16-baseline), not the maximum.
+2. Primary endpoint: per-animal AUC over 24-168 h, expressed as % of baseline, computed by trapezoidal integration. Baseline is the average of the three pre-surgery readings (§2.2), not the maximum.
 3. Primary test: exact, one-sided, rank-based test, GD-CBD vs vehicle, within cohort and pooled across cohorts with cohort as a stratum.
-   - Say why one-sided, in Methods, rather than letting it pass without comment. The lab's own stated convention is two-sided — "all tests were two-sided" appears verbatim in GD-Ket Theranostics §5.10 and §5.10.2 and in Liyanage 2027, in the latter specifically in the *in vivo* statistics paragraph, which is where our primary endpoint lives. The defence is prespecification, so the prespecification has to be visible: the analysis script was frozen before unblinding (§2.2 item 14).
+   - Say why one-sided, in Methods, rather than letting it pass without comment. The lab's own stated convention is two-sided — "all tests were two-sided" appears verbatim in GD-Ket Theranostics §5.10 and §5.10.2 and in Liyanage 2027, in the latter specifically in the *in vivo* statistics paragraph, which is where our primary endpoint lives. The defence is prespecification, so the prespecification has to be visible: the analysis script was frozen before unblinding (§2.2).
    - Say why cohort is a stratum rather than a nesting factor. Nesting on formulation was requested and reversed inside the same exchange — "this is one batch, so I don't think we need to do batch variability," then "okay, then maybe we won't nest." The reason given was about the plotted data being a single batch, which does not straightforwardly cover a pooled set of three cohorts and two preparations. Defensible, but argue it.
    - Rank-based is the one genuine point of contact with the lab's precedent: Theranostics used Kruskal-Wallis with Tukey-Kramer for seizure severity and Fisher exact for survival. What has no precedent in any paper in hand is the AUC-as-%-of-baseline endpoint, the pooling with cohort as a stratum, and the slope secondary — those are this plan's own constructions and need their own justification here.
 4. Replication/success criterion: GD-CBD/vehicle AUC ratio >=2 with exact-test p<=0.05 one-sided. State what that means at this n: at 4 GD-CBD vs 3 vehicle, every GD-CBD animal must outperform every vehicle animal.
@@ -407,127 +420,267 @@ Carries more weight now that the paper leads on CB2 and formulation.
 
 ### 3.0 In Vitro Results
 
-Results should carry substantial in vitro weight — "it should be heavy quite a bit on the in vitro stuff" — rather than the single line it had inside the characterization subsection against twelve items for flank-incision pain. Methods treats the in vitro work properly; the imbalance is in Results, which is what determines the paper's apparent weight. These items are the skeleton; the content comes from the raw assay records.
+**DRAFT NOW**
 
-1. CB2 expression rises with insult in **both** cell systems — LPS-stimulated microglia and glutamate-injured HT-22 — which is the "the target is there and we're going after the target" result.
-2. GD-CBD's inflammatory efficacy readout in each system, against free CBD at matched concentration, with the concentration stated and the millimolar range acknowledged (§2.0 item 0b).
-3. The cytokine panel result, one species, one plate (§2.0 item 0a). The panel is **TNF-alpha, IL-6, IL-1beta, IL-10**, with a **viability readout on every plate**, and GD alone and free CBD run on the same plates. Name the four analytes in Methods rather than writing "a cytokine panel."
-3a. **This readout has no figure panel.** Fig 2's panels are CB2 dose-response in two cell systems, binding-vs-functional, and uptake — no efficacy or cytokine panel anywhere. The cut of the old Fig 5 was justified by folding cytokines into the in vitro figure, and that fold never happened, so a Results item currently has no figure home. Either add the panel to Fig 2 or record that the Results item goes.
-4. Cellular uptake of GD-CBD vs free CBD (also listed as §3.1 item 0d; decide which subsection it lives in).
-5. Keep CB2 expression and the efficacy readout strictly separate: CB2 level is not an efficacy endpoint — "it's not going to do anything to the BV2 levels. That's not an efficacy endpoint."
-6. Status check before drafting item 2: §3.1 states "more concentration points added since the first pass" as fact and nothing in the repo confirms it happened — the 2026-11-02 record has it as a task for the following week ("Is this enough number of points? No, no. We need to do more"). With the headline number's basis also unverified (§1.2 item 6c), the curve behind the paper's central in vitro claim is doubly unconfirmed.
+1. CB2 expression rises with insult in **both** cell systems — LPS-stimulated microglia and glutamate-injured HT-22 — which is the "the target is there and we're going after the target" throughline.
+2. GD-CBD's inflammatory efficacy readout in each system, against free CBD at matched concentration, **with the concentration stated**.
+3. The cytokine panel result, one species, one plate: **TNF-alpha, IL-6, IL-1beta, IL-10**, with a viability readout on every plate, and GD alone and free CBD on the same plates.
+4. Cellular uptake of GD-CBD vs free CBD. [also listed under §3.1 — decide which subsection it lives in]
+5. Keep CB2 expression and the efficacy readout **strictly separate**. CB2 level is not an efficacy endpoint — "it's not going to do anything to the BV2 levels. That's not an efficacy endpoint."
+
+**BLOCKED — DON'T DRAFT YET**
+
+- (data, blocks item 2 and §3.1's potency sentence) **Were the extra CB2 concentration points actually run?** §3.1 states "more concentration points added since the first pass" as fact and nothing in the repo confirms it happened — the 2026-11-02 record has it as a task for the following week ("Is this enough number of points? No, no. We need to do more"). With the headline number's basis also unverified, the curve behind the paper's central in vitro claim is **doubly unconfirmed**.
+- (data) **Does any of this data exist in retrievable form?** No CB2 dose-response, cytokine, solubility, release or DLS/zeta/NMR file exists anywhere in the repo. Nobody has searched the lab's drives for it.
+- (PI) **Item 3 has no figure panel.** Fig 2's panels are CB2 dose-response in two cell systems, binding-vs-functional, and uptake — no efficacy or cytokine panel at all. Cutting the old Fig 5 was justified by folding cytokines into the in vitro figure, and the fold never happened. Either add the panel or cut the Results item.
 
 ### 3.1 Characterization of GD-CBD Conjugate
 
-0a. The formulation half of the paper's own claim has no Results content and no figure. The one-sentence summary of what the paper says is "we have a GD-CBD compound which is a better CB2 agonist than free CBD. **Better formulation, it's more soluble**, it can be used in multiple models." Items 1-5 cover loading, size/zeta/purity, CB2 potency, liver stability and release kinetics — no solubility measurement, no solution-stability measurement — and there is no formulation figure in the figure list, while the only solubility number in the paper is a grant specification (§1.2 items 5a-5b). Either a measured value exists and belongs here, or the second pillar of the paper's claim has no data behind it. That is for the author and Sujatha.
-0b. Measured aqueous solubility of GD-CBD vs free CBD, with the method stated — temperature, medium, saturation criterion, filtration, quantitation — and the basis named (conjugate mass or CBD-equivalent). Free CBD's solubility must be measured in the actual dosing vehicle, not only in water, or the comparison is confounded by how badly the comparator was formulated.
-0c. Stability of the conjugate in the dosing vehicle — the September outline's "Stability in vehicle (saline + 5% ACN)," which is a different measurement from both release kinetics and liver microsomes. Gated on the open vehicle-composition item.
-0d. In vitro cellular uptake of GD-CBD in the relevant cell types. The status map's REVISED tag on this line describes CB2 overexpression plus an inflammatory readout, which does not include uptake.
-0e. Correlation between in vitro release duration and in vivo efficacy duration — distinct from the biodistribution-behaviour correlation, which was separately and explicitly declared moot.
-1. Report Batch 4's confirmed properties: 11% CBD loading (1H NMR), plus size/zeta/purity once those specific Batch 4 numbers are finalized — don't carry over an older batch's numbers as if they're Batch 4's.
-2. CB2 functional potency: GD-CBD ~6-fold more potent than free CBD on a drug-equivalent basis, with more concentration points added since the first pass [basis unverified — §1.2 item 6c; "added since the first pass" unconfirmed — §3.0 item 6].
-2a. Two very different numbers for "how potent is this in vitro" are in circulation and both are in the lab record: **~10 µM** (the binding dataset, described as a good curve) and the **0.5-10 mM** range behind item 0b's "millimolar potency is less exciting, but that is fine." These are not in conflict if one is binding and the other is whole-cell functional — but the paper must say which quantity each number is, in the same sentence as the number. This is the same discipline Fig 2's binding-vs-functional separation enforces, and the reason for it is the GD-Ket error in §1.2 item 6d. v17's "7.8 µM" CB2 EC50 sits with the micromolar figure, not the millimolar one, which is a third reading to reconcile.
+**DRAFT NOW**
+
+1. Batch 4's confirmed properties: **11% CBD loading** by 1H NMR, plus size, zeta and purity once those specific Batch 4 numbers are final. Do not carry an older batch's numbers as if they were Batch 4's.
+2. CB2 functional potency: GD-CBD ~6-fold more potent than free CBD on a drug-equivalent basis. [basis unverified, and the grant says the opposite — see BLOCKED]
 3. Two in vitro systems, both reporting CB2 upregulation plus an inflammatory efficacy readout: LPS-activated microglia, and glutamate-injured HT-22 neurons.
-4. Liver microsomal stability (free CBD vs GD-CBD) — hold this sentence until the actual assay data are in hand. Do not borrow hepatocyte-targeting language from Porterfield/Sharma 2023: that paper has no microsomal stability assay at all, and its liver story is active ASGPR receptor-mediated hepatocyte targeting via galactose, a mechanism the glucose-dendrimer platform does not share. This is a passive metabolic stability comparison, a different claim entirely.
-5. Release kinetics — report once confirmed the full multi-day curve was actually run on Batch 4 before the final cohort's surgery.
-5a. Reviewer 1 pre-attacked both the release mechanism and the way it is quantified. On mechanism: "CBD release is critical for drug activity. Solely relying on ester cleavage may not be sufficient if modulating drug release on a defined schedule." On quantification: "the quantification of dendrimer-CBD over the treatment period requires further consideration, as CBD is released gradually and the dendrimer-CBD complex may undergo structural changes over time. HPLC-based quantification may not adequately capture these dynamics." Two consequences: (i) dosing the in vivo batch without its own release curve is directly exposed, so Batch 4's curve status needs stating, not eliding; (ii) if loading (11%) or release is reported from HPLC alone, say so plainly and state the limitation.
-5b. Characterization items the panel asked for that the draft does not name: dendrimer generation ("what is the degree of the dendrimer for this specific application, how will this be tested?") and a contingency if particle size is unsuitable — Reviewer 2 counted "an underdeveloped Aim 1 and 2 that lacks contingency plans" against the application. Generation is a one-line Methods fact and belongs in §2.1's characterization list.
+4. **Measured aqueous solubility of GD-CBD vs free CBD**, with the method stated — temperature, medium, saturation criterion, filtration, quantitation — and the basis named, conjugate mass or CBD-equivalent.
+   - Free CBD's solubility must be measured in the **actual dosing vehicle**, not only in water, or the comparison is confounded by how badly the comparator was formulated.
+5. **Stability in solution at room temperature over time**, free CBD vs GD-CBD. This is the second half of the formulation claim and a different measurement from both release kinetics and liver microsomes.
+6. Stability of the conjugate in the **dosing vehicle** specifically — September's "stability in vehicle (saline + 5% ACN)." Gated on the open vehicle-composition item.
+7. Release kinetics, reported once confirmed the full multi-day curve was actually run on Batch 4.
+8. Liver microsomal stability, free CBD vs GD-CBD, as a **passive metabolic stability comparison**.
+   - Do not borrow hepatocyte-targeting language from Porterfield/Sharma 2023: that paper has no microsomal stability assay at all, and its liver story is active ASGPR receptor-mediated hepatocyte targeting via galactose, a mechanism the glucose-dendrimer platform does not share.
+9. Correlation between in vitro release duration and in vivo efficacy duration — distinct from the biodistribution-behaviour correlation, which was separately and explicitly declared moot.
+10. State the **dendrimer generation and surface** (grant: "Generation 4 HD and Generation 2 GD") and a contingency if particle size proves unsuitable. Reviewer 2 counted "an underdeveloped Aim 1 and 2 that lacks contingency plans" against the application.
+
+**GRANT TEXT TO ADAPT**
+
+- See §2.1 for the measured characterization values (12.5% loading, 6.04 ± 0.8 nm, the two MW figures) and why each is prior-batch context rather than a Batch 4 number.
+- **DO NOT LIFT**, p2 — for GD-CBD there are no therapeutic-index data of any kind:
+  > "We have demonstrated that dendrimer conjugation enhances drug solubility, targeting, retention, and therapeutic index, which uniquely addresses the limitations of CBD…"
+
+**BLOCKED — DON'T DRAFT YET**
+
+- (PI, the first thing to raise) **Does a measured solubility value exist?** The formulation half of the paper's own claim currently has no Results content and no figure. The one-sentence summary of the paper is "we have a GD-CBD compound which is a better CB2 agonist than free CBD. **Better formulation, it's more soluble**, it can be used in multiple models." Items 1-3 and 7-8 cover loading, size/zeta/purity, potency, release and liver stability — and nothing covers solubility or solution stability. The only solubility number in the paper is a grant specification with no method. Either a measured value exists and belongs at items 4-5, or the second pillar of the claim has no data behind it.
+- (data) **The potency basis, and a flat contradiction with the grant.** v17 and v10 both say "GD-CBD retains comparable CB2 EC50 activity (7.8 μM) to free CBD" — equivalence, not a 6-fold gain — and 7.8 µM is the only CB2 number in either, with no assay, comparator or free-CBD EC50 given. Resolve the basis (conjugate vs drug-equivalent) before item 2 is drafted either way.
+- (data) **Was Batch 4's release curve run before the final cohort's surgery?** As of 2026-11-23 it had not been. Reviewer 1 pre-attacked both the mechanism and the quantification, so this cannot be elided:
+  - On mechanism: "CBD release is critical for drug activity. Solely relying on ester cleavage may not be sufficient if modulating drug release on a defined schedule."
+  - On quantification: "the quantification of dendrimer-CBD over the treatment period requires further consideration, as CBD is released gradually and the dendrimer-CBD complex may undergo structural changes over time. HPLC-based quantification may not adequately capture these dynamics."
+  - Two consequences: dosing the in vivo batch without its own release curve is directly exposed, so Batch 4's curve status needs stating rather than eliding; and if loading or release is reported from HPLC alone, say so plainly and state the limitation.
+- (data) **The microsome assay protocol and data**, from whoever ran it.
 
 ### 3.2 Validation of the Flank-Incision Model
 
-0a. The vehicle group's own time course: peak mechanical sensitivity at 48 h with gradual resolution over more than 7 days. This is the finding that makes §3.2 a validation section. Confirm the peak and resolution window against the raw data, not against the September text.
-6. Baseline thresholds across V12, V13, V25 — report the actual values per cohort with n, and **do not write that they were consistent**: V13's baselines run materially lower than V12's and V25's. Since the primary endpoint is expressed as % of baseline, a cohort with a lower baseline is not a neutral difference — it changes what a given % recovery means. This is an argument for cohort as a stratum (§2.6 item 27), so make it in Methods rather than smoothing it over here.
-7. Ropivacaine (0.25%, 200 uL/side, 400 uL total) confirms ongoing sensitization at the final test — settled protocol detail.
+**DRAFT NOW**
+
+1. The vehicle group's own time course: peak mechanical sensitivity at 48 h with gradual resolution over more than 7 days. This is the finding that makes §3.2 a validation section rather than a formality.
+2. Baseline thresholds across V12, V13 and V25 — report the actual values per cohort with n.
+   - **Do not write that they were consistent.** V13's baselines run materially lower than V12's and V25's. Since the primary endpoint is expressed as % of baseline, a lower baseline is not a neutral difference: it changes what a given % recovery means. That is an argument for cohort as a stratum, so make it in Methods rather than smoothing it over here.
+3. Ropivacaine (0.25%, 200 µL/side, 400 µL total) confirms ongoing sensitization at the final test — settled protocol detail.
+
+**BLOCKED — DON'T DRAFT YET**
+
+- (data) **Confirm item 1's peak and resolution window against the raw data**, not against the September text.
 
 ### 3.3 GD-CBD Efficacy — the paper's central result
 
-0a. Responder analysis: the percentage of animals returning to baseline threshold. At 4 vs 3 this is arguably more legible than the AUC comparison, and it is the natural companion to item 28's criterion.
-0b. Forest plot of effect sizes across cohorts — the status map keeps it ("the forest-plot framing from September is directly usable, update with V25's real numbers once statistics are settled") while it is absent from both this subsection and the figure list. Either build it or record the cut.
-8. Report as a two-stage claim. Exploratory look (done): V25's % of baseline time course shows GD-CBD separating from vehicle and free CBD, shape consistent with V12/V13. Real analysis (not yet done): per-animal AUC, 24-168 h, exact one-sided rank-based test, pooled with cohort as a stratum. Don't let the exploratory look stand in for the real test.
-9. Replication/success criterion once the real test runs: AUC ratio >=2, p<=0.05 one-sided; at 4 GD-CBD vs 3 vehicle, every GD-CBD animal must beat every vehicle animal.
-10. Secondary slope — pending the two-point-vs-regression decision.
-11. Duration: ~120 h is the real window, not the full 168 h AUC window.
-11a. A durability claim draws a metabolic-fate question. Reviewer 2 praised the retention data and then asked what the carrier is doing meanwhile: "Data demonstrating retention for 10 days in figure 3 is impressive," followed by "How does the dendrimer get metabolized if it is retained for 10 days in the injury site?", scored in Overall Impact as "a failure to characterize the metabolism of the dendrimer during its 10-day retention." The microsomal assay (§2.0a, §3.1 item 4) does not answer this — that tests how fast CBD/GD-CBD is metabolized in vitro, while the reviewers asked about the dendrimer's in vivo fate and clearance at the injury site. Do not present one as answering the other.
-12. Free-CBD comparator pooled across V12, V20 (one arm only), V25 — state explicitly; V13 never had a free-CBD arm.
+**DRAFT NOW**
+
+1. Report as a **two-stage claim**, and do not let the first stand in for the second.
+   - Exploratory look, done: V25's % of baseline time course shows GD-CBD separating from vehicle and free CBD, shape consistent with V12/V13.
+   - Real analysis, **not yet done**: per-animal AUC, 24-168 h, exact one-sided rank-based test, pooled with cohort as a stratum.
+2. The replication/success criterion once the real test runs: AUC ratio >=2, p<=0.05 one-sided — and at 4 GD-CBD vs 3 vehicle, every GD-CBD animal must beat every vehicle animal.
+3. Responder analysis: the percentage of animals returning to baseline threshold, with the prespecified definition ("at least 50% of baseline recovered at 3 or more consecutive time points"). At 4 vs 3 this is arguably more legible than the AUC comparison and is the natural companion to item 2.
+4. Secondary slope. [method open — §2.6]
+5. Duration: **~120 h is the real window**, not the full 168 h AUC window.
+6. Free-CBD comparator pooled across V12, V20 (one arm only) and V25 — state explicitly; V13 never had a free-CBD arm. [n and V20's inclusion disputed — §2.2]
+
+**GRANT TEXT TO ADAPT**
+
+- The grant's own efficacy figure is **prior data that corroborates item 5**, and is worth knowing because reviewers have seen it. Its Fig 6 plots 50% withdrawal threshold 0-200 g against time, with GD-CBD at roughly 105-115 g from 24-120 h, then falling to about 65 g at 144 h and about 42 g at 168 h, while free CBD and operated control sit at roughly 10-35 g throughout; baseline is about 80 g for all arms.
+  - So the grant's own plot shows the effect **decaying after 120 h**, which is exactly item 5's caveat.
+- **DO NOT LIFT**, and note the grant is internally inconsistent here: its text says improvement was "sustained across the study period" with "*p<0.05 at days 3-7", while its Approach says GD-CBD "restores baseline sensitivity for **5 days** after a single post-operative dose." The 5-day version agrees with item 5; the "sustained" version does not. Asterisks at 144 and 168 h annotate GD-CBD vs operated control even as GD-CBD is falling.
+  - v10 said "restores baseline sensitivity for five days after a **low**, single post-operative dose"; v17 dropped "low." If the dose-sparing argument is made, make it from the Redmond/Genaro sentence, not from the word "low."
+
+**BLOCKED — DON'T DRAFT YET**
+
+- (data) **Nothing in this subsection may trace to the V25 workbook's computed cells** — its dragged `Calc Imp` formula dropped A7, A8 and A9. Use the 2026-12-01 recomputation. See §2.6.
+- (decision) **Forest plot of effect sizes across cohorts.** The status map keeps it — "the forest-plot framing from September is directly usable, update with V25's real numbers once statistics are settled" — while it is absent from both this subsection and the figure list. Either build it or record the cut.
+- (reference) **A durability claim draws a metabolic-fate question**, so know what is coming. Reviewer 2 praised the retention data and then asked what the carrier is doing meanwhile: "Data demonstrating retention for 10 days in figure 3 is impressive," followed by "How does the dendrimer get metabolized if it is retained for 10 days in the injury site?", scored in Overall Impact as "a failure to characterize the metabolism of the dendrimer during its 10-day retention."
+  - The microsomal assay does **not** answer this — that tests how fast CBD/GD-CBD is metabolized in vitro, while the reviewers asked about the dendrimer's in vivo fate and clearance at the injury site. Do not present one as answering the other.
+  - The grant's nearest answers are its renal-clearance claims, and both are weak: one is "(not shown)" and the other's citation appears to be wrong. Neither addresses a 10-day retention. See §2.3.
 
 ### 3.4 Biodistribution
-13. GD-Cy5 qualitative localization, DRG neurons and glia, no quantification — hold this subsection until tissue existence is confirmed.
+
+**DRAFT NOW**
+
+1. GD-Cy5 qualitative localization, DRG neurons and glia, no quantification.
+
+**BLOCKED** — hold the entire subsection until tissue existence and probe identity are confirmed (§2.3).
 
 ### 3.5 Histological Assessment
-14. H&E across arms — morphology, inflammatory infiltration, suture-site response.
-15. IHC quantification — report once the marker (CD68 suggested; alternates Iba1, MPO) is chosen and stained. Reconcile with the qualitative-only ceiling at Figures item 9a.
+
+**DRAFT NOW**
+
+1. H&E across arms — morphology, inflammatory infiltration, suture-site response.
+
+**BLOCKED — DON'T DRAFT YET**
+
+- (PI) **IHC quantification**, once the marker is chosen and stained (CD68 suggested; alternates Iba1, MPO).
+  - Reconcile with the deliberate low-effort ceiling set for the CB2-overexpression showing — "don't like try to quantify or do too much, just show like an image and say it's more, it's less, that's good enough." That ceiling was set for CB2 specifically, so "IHC quantification" here needs squaring with it rather than quietly contradicting it.
+- (decision) **The wound-healing panels have no cut recorded**: periwound histology with injury quantification, and gross images, both from the October plan, both absent from the figure list, with the framing line "reduced hypersensitivity without affecting wound healing" absent too. The work was described as in progress and nearly complete. See Fig 4.
 
 ### 3.6 Epilepsy (collaborator's data)
 
-0a. Disclose that a partially-working batch was deliberately excluded — it was asked and answered directly ("Do we want to add the one that partially worked or no?" / "No"). §2.x item 5 gives the n and says it is not final, but the deliberate exclusion of a cohort is stated nowhere, in contrast to §4.4 item 14, which discloses the pain-side batch exclusion as a decision rather than an oversight. The epilepsy side needs the same sentence. Delayed-therapy groups also exist and were kept out of this paper for the chronic/TLE work; that exclusion is likewise undisclosed.
-0b. Confirm with Sujatha whether the condition she set on including this data at all is satisfied: "GDCBD is CB2 receptor in the brain, which is going to be only microglia. Is there CB2 in neurons? ... I'm talking about for the seizure, can we explain it? **If we cannot explain it, then we might be shooting ourselves in the foot by putting it in.**" A CA1/CA2/dentate-gyrus subpopulation answer was offered and the framing settled at "seizing neurons overexpress CB2," but whether that counted as the explanation being found is recorded nowhere. §2.x and §3.6 currently include the seizure data unconditionally.
-16. Collaborator's 8-panel dataset: seizure duration and severity reduction, improved 48 h survival; n stated as not final.
-17. Keep the 30 vs 3 mg/kg dose difference visible in Results, not only in Methods.
+**DRAFT NOW**
 
----
+1. The collaborator's 8-panel dataset: seizure duration and severity reduction, improved 48 h survival, with n stated as not final.
+2. Keep the **30 vs 3 mg/kg** dose difference visible in Results, not only in Methods.
+3. Disclose that a partially-working batch was deliberately excluded — it was asked and answered directly ("Do we want to add the one that partially worked?"), so it is a decision, not an omission, and it should read as one.
+4. State that the 15-minute group was selected on **N grounds**, with the delayed groups excluded for small n and high mortality (§2.x).
+
+**BLOCKED — DON'T DRAFT YET**
+
+- (PI) **Is the condition Sujatha set on including this data at all satisfied?** Her condition was that "GDCBD is CB2 receptor in the brain, which is going to be..." — i.e. the CB2 throughline has to hold in the brain for the epilepsy arm to belong in this paper. None of the CB2 stains or blots had been run as of the last check, so the condition is currently unmet rather than met.
+- (collaborator) Final n; the stages 3-4 vs 3-6 definition; whether survival is reportable at this n; animal sex (§2.x).
 
 ## 4. Discussion
 
 ### 4.1 Summary of Main Findings
-1. Lead with the CB2/formulation claim, not a pain claim.
-2. State the pain result's real strength once the actual exact-rank-test result is in.
+
+**DRAFT NOW**
+
+1. Lead with the **CB2 and formulation** claim, not a pain claim.
+2. State the pain result's real strength — once the actual exact-rank-test result is in, not before.
 
 ### 4.2 Mechanism Insights
 
-2a. State why a CB2 agonist should help, not only that CB2 is present: CB2 engagement triggers ionic current changes that shift the cell toward hyperpolarization, decreasing neuronal excitability, so an agonist supports what is essentially a protective mechanism. This is the sentence that connects the CB2-overexpression finding to an analgesic effect; without it the mechanism section asserts a target and never says what engaging it does.
-3. Lead with CB2 overexpression after insult — hedged as this paper's own supporting evidence, not settled literature fact — plus the solubility/formulation story. Evidentiary gap to raise with Sujatha rather than draft around: Sharma 2024 (same lab, GD2-VPA) doesn't just assert its uptake mechanism, it demonstrates it — activity-dependence, pharmacological transporter blockade, and a negative-control dendrimer that shows no uptake. Nothing of that rigor is currently planned for GD-CBD's CB2 story, and that is the lab's own bar.
-4. Frame the potency claim as **potency gain via targeted local bioavailability** — conjugation concentrates CBD at the site where CB2 is upregulated, which is why less drug produces more effect — not as the dendrimer changing what CBD does. Benchmark against equimolar free CBD; Sah 2023's phrasing is a direct template: "more potent and efficacious when compared to the equivalent amount of the free drug."
-4a. Do not write an absolute "not independent dendrimer bioactivity" — it is an unnecessary hostage, since this paper has no in vivo dendrimer-only arm with which to defend it. The defensible version is that **this study cannot separate the two**, which is already the §4.4 item 9 limitation. The study section's own premise is a bioactive carrier: the committee resume calls prior work with "Hydroxyl and Glucose dendrimers **as bioactive drug carriers**" rigorous, Reviewer 1 writes "The HD and GD dendrimers have shown desired bioactives as drug carriers," and Reviewer 2 probes the carrier's own effect on bystander cells ("what happens to the stromal cells at the injury site because of the presence of the dendrimer?"). The house framing — dendrimer as targeting/delivery vehicle, benchmarked against equimolar free drug — is still intact as a way of attributing the gain. No reviewer demanded a dendrimer-only control, so the named-limitation approach is not contradicted by the record.
+**DRAFT NOW**
+
+1. Say **why a CB2 agonist should help**, not only that CB2 is present: CB2 engagement triggers ionic current changes that shift the cell toward hyperpolarization, decreasing neuronal excitability, so an agonist supports what is essentially a protective mechanism.
+   - This is the sentence that connects the CB2-overexpression finding to an analgesic effect. Without it the mechanism section asserts a target and never says what engaging it does. Nothing in either grant version supplies it.
+2. Lead with CB2 overexpression after insult — **hedged as this paper's own supporting evidence, not settled literature fact** — together with the solubility and formulation story.
+3. Frame the potency claim as **potency gain via targeted local bioavailability**: conjugation concentrates CBD where CB2 is upregulated, which is why less drug produces more effect. Not as the dendrimer changing what CBD does.
+   - Benchmark against **equimolar** free CBD. Sah 2023's phrasing is a direct template: "more potent and efficacious when compared to the equivalent amount of the free drug."
+   - The grant's own best support for this is the Redmond/Genaro dose-sparing sentence (§1.2), which argues exposure rather than intrinsic potency — and which sits comfortably here precisely because it does.
+4. Do **not** write an absolute "the dendrimer is not independently bioactive." The defensible version is that **this study cannot separate carrier from payload**, which is already the §4.4 limitation.
+
+**GRANT TEXT TO ADAPT**
+
+- p2 — **ADAPT** as hedged mechanism background, in the same register as §1.3's wording constraints: "GD leverages altered glucose handling to promote disease-context-enriched neuronal uptake."
+- p9 — this **confirms** item 4's reading rather than contradicting it: the grant plans "free HD and GD controls" across receptor pharmacology, cell uptake, safety and interaction risk. So within the lab's own written plan, dendrimer bioactivity is a hypothesis to be tested, not a settled premise.
+- p3 — **DO NOT LIFT**: the grant drifts the other way once, describing unconjugated GDs as "producing significant functional and survival benefits (not shown)." Do not cite it for anything, but know that an absolute no-bioactivity sentence here could be contradicted by the lab's own grant language.
+
+**REFERENCE — why item 4 is worded that way, and what presses on it**
+
+4a. Do not write an absolute "not independent dendrimer bioactivity" — it is an unnecessary hostage, since this paper has no in vivo dendrimer-only arm with which to defend it. The defensible version is that **this study cannot separate the two**, which is already the §4.4 limitation. The study section's own premise is a bioactive carrier: the committee resume calls prior work with "Hydroxyl and Glucose dendrimers **as bioactive drug carriers**" rigorous, Reviewer 1 writes "The HD and GD dendrimers have shown desired bioactives as drug carriers," and Reviewer 2 probes the carrier's own effect on bystander cells ("what happens to the stromal cells at the injury site because of the presence of the dendrimer?"). The house framing — dendrimer as targeting/delivery vehicle, benchmarked against equimolar free drug — is still intact as a way of attributing the gain. No reviewer demanded a dendrimer-only control, so the named-limitation approach is not contradicted by the record.
 4d. The grant treats the dendrimer-only question as open and plans to test it: v17 proposes "free HD and GD controls" as part of its own design, so within the lab's current written plan "the dendrimer is never independently bioactive" is a hypothesis to be tested, not a settled premise. v17 also drifts the other way once, describing unconjugated GDs as "producing significant functional and survival benefits (not shown)" — do not cite that for anything, but know that an absolute no-bioactivity sentence here could be contradicted by the lab's own grant language.
 4b. The accurate statement is: vehicle-only is the lab's **published** convention; a stronger "chemistry dictates mechanism" framing exists in an unpublished draft, is internally unsettled, and has no dendrimer-alone control behind it. Do not cite that draft as licence for a stronger GD-CBD claim, and do not describe vehicle-only as uncontested either. The Rett perspective draft argues close to the opposite of vehicle-only in its thesis sentences — "the chemical composition, surface chemistry and intrinsic properties of the dendrimer platform **dictate the cell-specific uptake, mechanism and subsequent therapeutic profile of the conjugated drug molecules**," and "HD and GD conjugates serve as two **pharmacologically distinct** nanotherapeutic platforms" — with five of ten candidate titles using "dictates"; but its own first author flagged that claim as unverified in a comment still unresolved at the last save, and the softer running title ("through distinct cell-specific mechanisms") is the one selected. The reconcilable reading, and the only one the controls support: dendrimer chemistry determines **which cell** the drug reaches, and because the cell types differ biologically the operative mechanism and outcome differ — the drug's own pharmacology is never claimed to change.
 4c. Two external pressures on the same seam, neither citable as quantitative evidence.
  (i) EP4577246A1 reports, in a figure legend, "an NMD AR 1A/2B antagonist assay for glucose dendrimer-ketamine (IC50 = 4.54 [uM]), hydroxyl dendrimer-ketamine (IC50 >100), and norketamine (IC50 = 6.96 [uM])." The payload is **norketamine**, not ketamine (the patent's own synthesis figures say so; its assay text misnames it); the hydroxyl value is an unbounded ">100" printed with no units, so no fold-ratio can be stated from it — use the patent's own qualitative wording, "HD-ketamine does not demonstrate NMD AR 1A/2B ion channel blockage while GD-ketamine does." It is not a surface difference: "Both hydroxyl and GD dendrimers have OH surface groups," with the divergence attributed speculatively to interior architecture ("The drug may fold into the hydrophobic core of the hydroxyl dendrimer but may open outwards in the hydrophilic interior of the glucose dendrimer"). That strengthens the §4.2 seam — same payload, same surface chemistry, same linker, different scaffold interior, different receptor-level activity, a difference neither biodistribution nor surface targeting explains — but do not cite it for that. The assay has no documented protocol anywhere (no cell line, no ion-flux or patch-clamp method), no n, no replicate, no error and no statistic in the entire patent, no MALDI/DLS/zeta of any kind, no purity figure for any conjugate, no dendrimer-only arm in any assay, plus visible internal errors (identical EC50 pairs legended for two different receptors; 13.07 vs 13.08 and 4.3 vs 4.263 for the same datapoint; an opioid-kappa "~7 fold better" that is arithmetically backwards). Treat the patent as adequate evidence that the lab made these conjugates and what it claims qualitatively, and inadequate for any quantitative citation.
- (ii) Liyanage 2027's thesis is explicitly architecture-driven pharmacology, hedged with "may": conjugation "fundamentally alters the temporal and spatial context of NMDAR engagement," the "dendrimer architecture constrains widespread surface NMDA receptor engagement, thereby spatially restricting receptor interaction," and the conjugate "may preferentially influence intracellular or endosomal NMDAR pools." But there is no drug-free dendrimer arm anywhere in it, in vivo or in vitro — the in vivo design is two arms, pilocarpine+ketamine and pilocarpine+GD-Ket; the in vitro groups are control/ketamine/GD-Ket, PBS/media/GD-Ket/ketamine, and ketamine/GD-Ket/saline; "vehicle," "dendrimer alone" and "unconjugated" appear nowhere. So every GD-Ket-vs-ketamine delta it reports is attributable to the dendrimer rather than to the drug and the paper cannot distinguish them — the §4.4 item 9 problem, in the lab's flagship platform paper. It is therefore not a precedent that licenses a stronger GD-CBD claim; it is the clearest demonstration that one cheap missing arm separates a mechanism claim from an association. The defensible position stays the one in 4a: attribute the gain to targeted local bioavailability, and state plainly that this study cannot separate carrier from payload.
+ (ii) Liyanage 2027's thesis is explicitly architecture-driven pharmacology, hedged with "may": conjugation "fundamentally alters the temporal and spatial context of NMDAR engagement," the "dendrimer architecture constrains widespread surface NMDA receptor engagement, thereby spatially restricting receptor interaction," and the conjugate "may preferentially influence intracellular or endosomal NMDAR pools." But there is no drug-free dendrimer arm anywhere in it, in vivo or in vitro — the in vivo design is two arms, pilocarpine+ketamine and pilocarpine+GD-Ket; the in vitro groups are control/ketamine/GD-Ket, PBS/media/GD-Ket/ketamine, and ketamine/GD-Ket/saline; "vehicle," "dendrimer alone" and "unconjugated" appear nowhere. So every GD-Ket-vs-ketamine delta it reports is attributable to the dendrimer rather than to the drug and the paper cannot distinguish them — the §4.4 problem, in the lab's flagship platform paper. It is therefore not a precedent that licenses a stronger GD-CBD claim; it is the clearest demonstration that one cheap missing arm separates a mechanism claim from an association. The defensible position stays the one in 4a: attribute the gain to targeted local bioavailability, and state plainly that this study cannot separate carrier from payload.
 
 ### 4.3 Clinical Translation Potential
 
-0c. Make the affirmative safety argument from platform precedent, which is the Discussion content that was meant to stand in place of the cut toxicity figure — not merely note the absence of toxicity data (§4.4 item 12). Conjugates on this platform have generally been safe; **cite the GD-Ket paper**; argue that the dendrimer gives a higher therapeutic index, so CBD's own dose-related liabilities (§1.2 item 3d) can be reduced at an effective dose. Keep it an argument from precedent and from the lower effective dose, never a safety claim about GD-CBD itself, which has no safety data. Note "therapeutic index" appears nowhere in the outline at present.
-0d. Situate the compound against the one approved product: **the only FDA-approved CBD is Epidiolex**, approved for roughly three narrow indications. The argument is access to many more indications. Epidiolex is also the standard of care that makes the oral route the comparator, and the draft currently builds §4.3 entirely from the internal target product profile without naming it once.
+**DRAFT NOW**
 
-0a. The target product profile from the preclinical development plan: oral capsule or tablet, once daily, a 30-50% pain-responder rate, improved sleep and function, opioid-sparing as a supportive rather than primary claim, and liver-safe with routine monitoring. Use it to shape the subsection, but keep each element at the strength the data supports — the responder rate in particular is an aspiration, not a result.
-0b. Drug-drug interaction and abuse-liability considerations: DDI panels geared to pain standard-of-care (duloxetine, pregabalin, TCAs, tramadol and opioids), and preclinical CPP/locomotor work for abuse liability. The plan's own "no drug-drug interactions" claim is orphaned as a claim — do not repeat it without a source.
-0c. CMC and release specification items worth naming as translational requirements rather than results: MW distribution, residual solvents, a free-CBD release spec, ICH stability conditions and photostability. Only the endotoxin element and v17's 2% residual-free-CBD figure have survived anywhere.
-5. Constrain to what's already public (2025 CRS abstract, patent filed).
-6. Option A: lead with post-op pain (opioid-sparing framing, large population). Option B: lead with the platform itself — CB2-agonist delivery, pain and seizures as two proofs of concept. B is more consistent with the "CB2 paper, not pain paper" reframing. The author's and Sujatha's call.
-7. State only the advantages actually shown: solubility, potency, (pending) duration.
+1. Situate the compound against the one approved product: **the only FDA-approved CBD is Epidiolex**, approved for roughly three narrow indications; the argument is access to many more. Epidiolex is also the standard of care that makes the oral route the comparator — and the draft currently builds this whole subsection from an internal target product profile without naming it once.
+2. Make the **affirmative safety argument from platform precedent** — this is the Discussion content that was meant to stand in place of the cut toxicity figure, not merely a note that toxicity data is absent. Conjugates on this platform have generally been safe; **cite the GD-Ket paper**; argue that the dendrimer gives a higher therapeutic index, so CBD's own dose-related liabilities can be reduced at an effective dose.
+   - Keep it an argument from precedent and from the lower effective dose, **never** a safety claim about GD-CBD itself, which has no safety data.
+   - "Therapeutic index" appears nowhere in the outline at present, and it is the grant's own term for this argument.
+3. The drug-drug-interaction argument, which is stronger in clinical framing than as a panel description: CBD inhibits major metabolic enzymes and transporters, and that matters specifically for **peri-operative polypharmacy**. Then the DDI panels geared to pain standard-of-care (duloxetine, pregabalin, TCAs, tramadol, opioids), and preclinical CPP/locomotor work for abuse liability.
+   - The plan's own "no drug-drug interactions" claim is orphaned — do not repeat it without a source.
+4. The target product profile, used to shape the subsection but held at the strength the data supports: oral capsule or tablet, once daily, a 30-50% pain-responder rate, improved sleep and function, opioid-sparing as a supportive rather than primary claim, liver-safe with routine monitoring. The responder rate in particular is an **aspiration, not a result**.
+5. CMC and release specifications, named as translational requirements rather than results: MW distribution, residual solvents, a free-CBD release spec, ICH stability conditions, photostability.
+   - The grant's own spec table carries more than the outline had credited: endotoxin <0.25 EU/mL, osmolality 250-350 mOsm/kg, storage-stability specs and MW, with residual free CBD as "≤2%."
+6. A scale-up argument, which the outline makes nowhere: non-toxic inexpensive building blocks, click chemistry, and existing GMP translation experience on this platform.
+7. Constrain everything to what is already public — the 2025 CRS abstract and the filed patent.
+8. State only the advantages actually shown: solubility, potency, and (pending) duration.
+
+**GRANT TEXT TO ADAPT**
+
+- Platform clinical precedent, p2 — **ADAPT for item 2**, and keep the HD/GD distinction explicit, because all of this is **hydroxyl**-dendrimer data, not glucose-dendrimer data:
+  > "We showed that HDs are nontoxic, even at 500+ mg/kg in preclinical models and are cleared intact through the kidney (conjugates are not metabolized), including in humans in several Phase I trials. … Our first clinical dendrimer conjugate, HD-n-acetylcysteine (HD-NAC or OP-101) significantly improved outcomes in preclinical models and hospitalized severe COVID-19 patients in a Phase 2a trial following a single intravenous dose. HD-NAC reduced mortality by 40% compared to standard of care, decreased brain injury biomarkers to healthy control levels, and was the only drug to address neurological injury in COVID. A self-administered, subcutaneous, once-a-month dendrimer-sunitinib analog treatment for wet AMD and DME recently completed a Phase 2a trial demonstrating bilateral treatment of retinal disease without adverse events…"
+  - **Check the mortality number before using it.** The grant words the same result two ways: "reduced mortality by 40%" on p2 and "improved survival (82% vs 43% for standard of care)" on p3. Those are not the same statistic.
+  - Note the outline wants the **GD-Ket** paper cited for item 2; these HD results are additional precedent, not a substitute.
+- Epidiolex liabilities, p1 — **ADAPT for items 1 and 3**, and this is the citable version of §1.2's off-target barrier:
+  > "Epidiolex has been associated with somnolence, diarrhea, decreased appetite, and DDIs, and carries an antiepileptic-class warning for suicidal ideation, all of which necessitate monitoring and complicate broader pain use."
+- Scale-up, p2 — **ADAPT for item 6**, keeping the experience attributed to HD-NAC:
+  > "The non-toxic, inexpensive building blocks and use of click chemistry provides a simple, high throughput, cost-effective scale-up approach… We have experience translating this click chemistry approach to production under Good Manufacturing Practices (GMP) and into clinical trials."
+- Route, p2 — **ADAPT**, and note it is **broader than item 4's oral-only profile**: "Potential to achieve analgesia via convenient systemic administration modalities (e.g., oral, subcutaneous)." If subcutaneous is a real option it strengthens the formulation argument; if the profile is oral-only, the two documents should not disagree.
+- **DO NOT LIFT** — significance inflation, and the first contains a claim this paper cannot support at all:
+  > "We have demonstrated that dendrimer conjugation enhances drug solubility, targeting, retention, and therapeutic index, which uniquely addresses the limitations of CBD…"
+  > "advance a development-ready durable, non-addictive analgesic towards clinical translation as an alternative to opioids."
+  > "Durable, non-addictive analgesia with dose sparing compared to free CBD and potential to significantly reduce peri-operative and chronic opioid use…"
+  > "Safe, effective, and convenient cell-targeted therapy with potential to become best-in-class, frontline therapy."
+  - "Development-ready" in particular works directly against §4.5's instruction to soften "IND-enabling."
+- **DO NOT LIFT** the DDI plan itself, p9 — future work only: "evaluate metabolism and DDI potential using human liver microsomes and inhibition panels for CYP (CYP3A4, 2C19, 2C9, 2D6) and UGT enzymes (UGT1A9, 2B7)." The outline's own DDI targets do not appear anywhere in the grant.
+
+**BLOCKED — DON'T DRAFT YET**
+
+- (PI) **Framing choice, yours and Sujatha's.** Option A: lead with post-op pain — opioid-sparing framing, large population. Option B: lead with the platform — CB2-agonist delivery, with pain and seizures as two proofs of concept. B is more consistent with the "CB2 paper, not pain paper" reframing.
 
 ### 4.4 Study Limitations
 
-0. Structure decision, not mine. Option A: keep a dedicated Limitations heading (more conventional for a pain-journal audience). Option B: interleave with no heading of any kind, which is what this lab's own papers do — none has a Limitations heading and none has a "challenges and future directions" heading either; limitations are fused into Discussion prose a clause at a time, each paired with the work that would resolve it. GD-Ket Theranostics is the clearest model and puts two of its three caveats in unusual places: one inside Methods ("Behavioral scoring using the Racine scale show the control of behavioral seizures, and we do not confirm electrographic seizure termination. Future studies using the EEG monitoring are necessary..."), one inside Results (explaining a comparator it chose not to run), and one at the end of the Discussion (no chronic/spontaneous-seizure follow-up; no females, with the rationale). Liyanage 2027 contains no instance of the word "limitation" at all and handles its sex limitation inline in Methods.
-8. Small n; one independent new preparation as the replication test.
-9. No in vivo dendrimer-only control — claim narrowed to "GD-CBD vs vehicle and free CBD," never "CBD is the active component." The lab's own SE paper did include that arm, so this sits below its own recent bar rather than being a field-wide omission: GD-Ket Theranostics §2.4, "GD alone had no anti-seizure effect (Fig. S4j) p=0.7615, F (DFn, Dfd) = 2.615(3,8)) indicating that the therapeutic efficacy is due to the conjugated drug rather than the dendrimer itself," with a GD-alone arm in the Seahorse work too. That single cheap arm is what licenses the sentence this draft wants to write and currently cannot. The Rett draft has no dendrimer-alone efficacy arm anywhere (its Cy5 constructs are tracers only), which is precisely why its stronger claim is internally contested (§4.2 item 4b). If an arm is ever added, Lesniak 2024's design is the one to copy: a ligand-omitted control conjugate plus an isogenic target-positive/target-negative cell pair, which produced a clean crossover rather than a null.
-9a. Two more limitations, both well-precedented as field-wide gaps. (i) **Endotoxin.** If GD-CBD reports it, naming the LAL format and the inhibition/enhancement control is a genuine differentiator; if it doesn't, that is a second named limitation. Dobrovolskaia 2010 does not fill the gap — it is an endotoxin/LAL assay-validity and rabbit-pyrogen paper with no hemolysis, complement, CARPA or platelet work — but it does show that carboxy-terminated G5 PAMAM invalidated the kinetic chromogenic LAL format and that two "valid" formats disagreed by >25% on another polymer. Treat this as an optional addition, not a requirement: it was requested by nobody (see item 12). (ii) **Dendrimer in vivo metabolic fate**, per the R01 reviewers (item 17), distinct from the microsomal assay.
-9b. Microsomal stability has no in-lab template — no paper in hand reports a liver-microsome or hepatocyte stability assay. The closest analogues are Tallon 2022's two-compartment release design (1 mg/mL conjugate in PBS pH 7.4 vs citrate pH 5.5 plus esterase, 37 C with shaking, duplicate 200 uL aliquots, methanol quench, free drug by HPLC against a standard curve), closest for an ester-linked conjugate though it never states the esterase species, source or concentration, which should not be replicated; and Sharma 2018's integrity/shelf-stability design (TCEP reduction plus 6 months at 4 C and 25 C, reading purity, retention-time shift and free-drug release). Do not copy GD-Ket Theranostics' overreach here — that conjugation "prevents hepatic enzymatic degradation, **and subsequent toxic effects of the metabolites**" is a toxicity claim no microsome experiment supports. Keep the stability-not-toxicity framing.
-10. Single sex (female), estrous phase untracked. Name it plainly, with the resolving work attached (item 0). v17's "All studies include both sexes" with sex-stratified randomization is prospective grant design for future work, not a description of the completed cohorts, which are documented female — a design-vs-conduct gap, not a contradiction, and it should not be written up as one. What it does mean is that the limitation will be read against a grant promising both sexes. Liyanage 2027's structure is reusable: a Methods mini-heading "Sex as biological variable," a mechanistic reason with three citations, the decision stated plainly ("we conducted our biodistribution and efficacy studies using male mice"), and a forward commitment ("We will include both males and females in further studies"). Both in-lab precedents are single-sex **male** for mechanistic reasons while ours is single-sex **female**, so only the structure transfers, not the rationale — and in both the sex statement never resurfaces in the Discussion, reading as policy compliance rather than a limitation. With a dedicated heading, ours will be more candid than either.
-11. Single dose (3 mg/kg); 10/30 mg/kg out of scope.
-12. Hepatotoxicity, hemocompatibility/complement, locomotor/sedation — none assessed, and hepatotoxicity stays unassessed as a settled scope decision rather than an open question. Word it with the reason attached: "We are not going to be able to show toxicity with CBD because CBD itself is not that toxic. All of its toxicity are chronic toxicity and so we're not going to be able to show that." The ALT/AST panels were cut from Fig 4 on exactly that basis. Do not propose locating banked terminal serum and running it.
-13. Cross-species markers (epilepsy tissue mouse, pain tissue rat) if drawn anywhere.
-14. Batch-history disclosure is partial by deliberate choice (V12/V13/V20-partial/V25 only) — a decision, not an oversight.
-15. The plan's existing "ACN vehicle" limitation sentence is stale — rewrite it once vehicle composition is confirmed, around the lab's own "not clinically viable" statement (§2.1 item 6-note).
-16. Oxidation state (HU-331) not fully analytically resolved.
-17. Which of these limitations an actual review panel raised, in descending weight: (a) quantitative biodistribution and clearance, including the absent whole-body study; (b) the dendrimer's metabolic fate during multi-day retention; (c) CBD's absolute receptor potency and its suitability as the payload; (d) release control via linker chemistry and the trustworthiness of HPLC quantification over time; (e) solubility improvement not quantified against the real in vivo vehicle; (f) neuron-specificity of GLUT-mediated uptake; (g) dendrimer generation/size and contingency planning; (h) one sample-size remark, "It is unclear how many animals were tested in figure 7, reducing the robustness of the data." Items (a), (b), (e) and (f) have no counterpart in the current limitations list and are the gaps most likely to be raised again.
-17a. State that the PI asked for more animals and the request was declined — the list currently says "small n" without that context. She said "one way to think about it is actually you just need to add 2 more animals per group. The others look fine," and accepted unequal arms ("Fine, just do it then"). The decision on 2026-11-03 was to stay at 4/3/2, reconfirmed 2026-11-23. The draft states 4/3/2 accurately; what is missing is that an explicit instruction was turned down. It matters because those two animals were the cushion for dropping a weird animal, and §2.6 item 28a records that no exclusion rule exists either — the two gaps compound.
-17c. The program already has a documented answer to the linker attack and the draft records only the attack. §3.1 item 5a logs Reviewer 1's criticism that relying on ester cleavage may not control release on a defined schedule; the preclinical development plan's linker strategy is the answer — "primary plan = non-enzymatic slow-release or activity-while-bound; keep a backup esterase-cleavable linker if PD requires partial release." This also bears on §4.2: "activity-while-bound" is a deliberate design intent, a different claim from the vehicle-only framing, and should be reconciled with it rather than asserted alongside it.
-18. What the panel did not raise is weak reassurance, not strong. Nothing was said about single sex or estrous phase (all three reviewers recorded "Sex: Not Applicable," the human-subjects inclusion field, so animal sex drew no scientific comment at all), the statistical plan, prespecification, multiplicity, AUC endpoints, slope analysis, blinding, randomization, strain, batch-to-batch consistency, hepatotoxicity, hemocompatibility/complement, or locomotor/sedation — and CB2 is never mentioned by any reviewer, appearing only in the applicant's own description. But this was a biomaterials/nanoscience/drug-delivery special emphasis panel (ZRG1 BBBT-T), which attacked chemistry, biodistribution, metabolism, targeting and payload choice and left behavioral-pharmacology rigor and statistics almost untouched. A pain or pharmacology journal's reviewers would not share that blind spot, so these items stay on the limitations list as drafter-identified risks.
-19. For the "what's already public" constraint in §1.2 item 7: as of the Merkin seed-grant outline (2026-07-14), **GD-Ketorolac** was the lab's named conjugate for the pain program, and the in-hand efficacy precedent there is **paw edema** (carrageenan/CFA/formalin, Hargreaves and von Frey) — the model this paper cut. GD-CBD appears in that document only as an open question in a margin comment ("Include GD-CBD in flank incision as well?"). So if any sentence invokes prior lab efficacy precedent for a dendrimer-drug conjugate in pain, the underlying data is GD-Ketorolac in paw edema, not GD-CBD in incision — don't let the two blur. That outline also contains no characterization data at all, so it is not a source for any physicochemical number.
+**DRAFT NOW**
 
-19a. **Batch dependence is the paper's central scientific risk and the outline has no sentence on it.** Three independent records say the same thing. The batch history: Batch 1 (Cayman) "fully characterized, looks good; worked in vivo"; Batch 2 (Dalton) "failed in vivo"; Batch 3 (Cayman vial #1) "failed in vivo," with the note "made oxidized, but not at the time of reaction, leads to HU-331"; Batch 4 (Cayman vial #2) is the current material. The internal framing of the program is "discovery cohort worked; later cohorts didn't reproduce it; **batch-dependence is the open problem**." And the PI's own reading of why — "I think it is the conjugate" — points at the material rather than the model or the method. Two drafting consequences. First, the paper's replication claim rests on one independent preparation (§2.2 item 13) against a documented history of preparations that failed, so the limitation paragraph has to say what varied and what is controlled for it, not just "n is small." Second, the mechanism is identified and testable: **HU-331, the oxidation product, is indistinguishable from CBD by NMR** because of a resonance form (the same applies to THC), so NMR purity alone cannot establish that a batch is good — and HU-331 is known to form during storage, not only at synthesis. That is why starting-material LC-MS matters (no dendrimer present at that step) and why the QC claim in Methods must name the method that can actually see HU-331, with the honest caveat that vial #1 has aged since use, so a positive result on it is suggestive rather than proof. Analytical status, stated plainly: mass, NMR and HPLC have been tried; HPLC "may work," and the recorded result was peaks not resolving.
+1. Small n, with **one** independent new preparation as the replication test — not three (§2.2).
+2. Say that the PI asked for more animals and the request was declined. The list currently says "small n" without that context, and the context is what makes the next two items land.
+3. No in vivo dendrimer-only control — so the claim is narrowed to "GD-CBD vs vehicle and free CBD," never "CBD is the active component."
+4. Single sex (female), estrous phase untracked.
+5. Single dose (3 mg/kg); 10 and 30 mg/kg out of scope.
+6. Hepatotoxicity, hemocompatibility/complement, and locomotor/sedation — none assessed. Hepatotoxicity stays unassessed as a **settled scope decision**, not an open question, and should be worded with the reason attached: "We are not going to be able to show toxicity with CBD because CBD itself is not that toxic. All of its toxicity are chronic toxicity and so we're not going to be able to show that." The ALT/AST panels were cut from Fig 4 on exactly that basis. Do not propose locating banked terminal serum and running it.
+7. Cross-species markers (epilepsy tissue mouse, pain tissue rat) wherever a comparison is drawn.
+8. Batch-history disclosure is partial **by deliberate choice** (V12/V13/V20-partial/V25 only) — a decision, not an oversight.
+9. Oxidation state (HU-331) not fully analytically resolved.
+10. The dendrimer's in vivo metabolic fate during multi-day retention — distinct from the microsomal assay, and the thing the reviewers actually asked about.
+11. The absent whole-body biodistribution comparison, named explicitly rather than left as "qualitative only" (§2.3).
+12. Solubility improvement not quantified against the real in vivo vehicle (§2.1).
+13. Neuron-specificity of GLUT-mediated uptake not demonstrated (§1.3).
+14. **Batch dependence** — see the dedicated item below; this is the one the current list is missing most.
+15. A contingency paragraph, which the outline has nowhere and which Reviewer 2 counted against the application: "an underdeveloped Aim 1 and 2 that lacks contingency plans." The grant's own contingencies are alternative linker chemistry and reducing payload if solubility fails.
+
+**GRANT TEXT TO ADAPT**
+
+- **DO NOT LIFT**, p12 — the grant plans a single-dose acute toxicity study, future only, and at a dose far from this paper's anchors: "evaluate single-dose acute toxicity for free CBD, HD-CBD, and GD-CBD at a dose equivalent of 250 mg/kg administered IP." Item 6's scope decision governs; 250 mg/kg IP is also a long way from the ~700 mg/kg oral hepatotoxicity anchor in §1.2.
+- **DO NOT RESTATE**, p6 — "GD-CBD caused no observable changes in behavior or sedation during the study period." Item 6 says sedation was never assessed. The grant asserts the observation; this paper cannot.
+- v10 contained ion-channel and hERG safety work that **v17 deleted entirely** — Nav1.7/Nav1.8 automated patch clamp and hERG screening. Yet v17's Innovation bullet still claims the conjugate "preserv[es] CB2, PPARγ, adenosine, TRP, and **Nav** activity." With the Nav assays gone, that claim is unsupported in the grant's own plan. Do not inherit it.
+
+**REFERENCE — structure, precedent and what a panel actually said**
+
+0. Structure decision, not mine. Option A: keep a dedicated Limitations heading (more conventional for a pain-journal audience). Option B: interleave with no heading of any kind, which is what this lab's own papers do — none has a Limitations heading and none has a "challenges and future directions" heading either; limitations are fused into Discussion prose a clause at a time, each paired with the work that would resolve it. GD-Ket Theranostics is the clearest model and puts two of its three caveats in unusual places: one inside Methods ("Behavioral scoring using the Racine scale show the control of behavioral seizures, and we do not confirm electrographic seizure termination. Future studies using the EEG monitoring are necessary..."), one inside Results (explaining a comparator it chose not to run), and one at the end of the Discussion (no chronic/spontaneous-seizure follow-up; no females, with the rationale). Liyanage 2027 contains no instance of the word "limitation" at all and handles its sex limitation inline in Methods.
+9a. Two more limitations, both well-precedented as field-wide gaps. (i) **Endotoxin.** If GD-CBD reports it, naming the LAL format and the inhibition/enhancement control is a genuine differentiator; if it doesn't, that is a second named limitation. Dobrovolskaia 2010 does not fill the gap — it is an endotoxin/LAL assay-validity and rabbit-pyrogen paper with no hemolysis, complement, CARPA or platelet work — but it does show that carboxy-terminated G5 PAMAM invalidated the kinetic chromogenic LAL format and that two "valid" formats disagreed by >25% on another polymer. Treat this as an optional addition, not a requirement: it was requested by nobody (see the panel-coverage note below). (ii) **Dendrimer in vivo metabolic fate**, per the R01 reviewers (see the panel list below), distinct from the microsomal assay.
+9b. Microsomal stability has no in-lab template — no paper in hand reports a liver-microsome or hepatocyte stability assay. The closest analogues are Tallon 2022's two-compartment release design (1 mg/mL conjugate in PBS pH 7.4 vs citrate pH 5.5 plus esterase, 37 C with shaking, duplicate 200 uL aliquots, methanol quench, free drug by HPLC against a standard curve), closest for an ester-linked conjugate though it never states the esterase species, source or concentration, which should not be replicated; and Sharma 2018's integrity/shelf-stability design (TCEP reduction plus 6 months at 4 C and 25 C, reading purity, retention-time shift and free-drug release). Do not copy GD-Ket Theranostics' overreach here — that conjugation "prevents hepatic enzymatic degradation, **and subsequent toxic effects of the metabolites**" is a toxicity claim no microsome experiment supports. Keep the stability-not-toxicity framing.
+10. Single sex (female), estrous phase untracked. Name it plainly, with the resolving work attached (see the structure note above). v17's "All studies include both sexes" with sex-stratified randomization is prospective grant design for future work, not a description of the completed cohorts, which are documented female — a design-vs-conduct gap, not a contradiction, and it should not be written up as one. What it does mean is that the limitation will be read against a grant promising both sexes. Liyanage 2027's structure is reusable: a Methods mini-heading "Sex as biological variable," a mechanistic reason with three citations, the decision stated plainly ("we conducted our biodistribution and efficacy studies using male mice"), and a forward commitment ("We will include both males and females in further studies"). Both in-lab precedents are single-sex **male** for mechanistic reasons while ours is single-sex **female**, so only the structure transfers, not the rationale — and in both the sex statement never resurfaces in the Discussion, reading as policy compliance rather than a limitation. With a dedicated heading, ours will be more candid than either.
+17. Which of these limitations an actual review panel raised, in descending weight: (a) quantitative biodistribution and clearance, including the absent whole-body study; (b) the dendrimer's metabolic fate during multi-day retention; (c) CBD's absolute receptor potency and its suitability as the payload; (d) release control via linker chemistry and the trustworthiness of HPLC quantification over time; (e) solubility improvement not quantified against the real in vivo vehicle; (f) neuron-specificity of GLUT-mediated uptake; (g) dendrimer generation/size and contingency planning; (h) one sample-size remark, "It is unclear how many animals were tested in figure 7, reducing the robustness of the data." Items (a), (b), (e) and (f) have no counterpart in the current limitations list and are the gaps most likely to be raised again.
+17a. State that the PI asked for more animals and the request was declined — the list currently says "small n" without that context. She said "one way to think about it is actually you just need to add 2 more animals per group. The others look fine," and accepted unequal arms ("Fine, just do it then"). The decision on 2026-11-03 was to stay at 4/3/2, reconfirmed 2026-11-23. The draft states 4/3/2 accurately; what is missing is that an explicit instruction was turned down. It matters because those two animals were the cushion for dropping a weird animal, and §2.6 records that no exclusion rule exists either — the two gaps compound.
+17c. The program already has a documented answer to the linker attack and the draft records only the attack. §3.1 logs Reviewer 1's criticism that relying on ester cleavage may not control release on a defined schedule; the preclinical development plan's linker strategy is the answer — "primary plan = non-enzymatic slow-release or activity-while-bound; keep a backup esterase-cleavable linker if PD requires partial release." This also bears on §4.2: "activity-while-bound" is a deliberate design intent, a different claim from the vehicle-only framing, and should be reconciled with it rather than asserted alongside it.
+18. What the panel did not raise is weak reassurance, not strong. Nothing was said about single sex or estrous phase (all three reviewers recorded "Sex: Not Applicable," the human-subjects inclusion field, so animal sex drew no scientific comment at all), the statistical plan, prespecification, multiplicity, AUC endpoints, slope analysis, blinding, randomization, strain, batch-to-batch consistency, hepatotoxicity, hemocompatibility/complement, or locomotor/sedation — and CB2 is never mentioned by any reviewer, appearing only in the applicant's own description. But this was a biomaterials/nanoscience/drug-delivery special emphasis panel (ZRG1 BBBT-T), which attacked chemistry, biodistribution, metabolism, targeting and payload choice and left behavioral-pharmacology rigor and statistics almost untouched. A pain or pharmacology journal's reviewers would not share that blind spot, so these items stay on the limitations list as drafter-identified risks.
+19. For the "what's already public" constraint in §1.2: as of the Merkin seed-grant outline (2026-07-14), **GD-Ketorolac** was the lab's named conjugate for the pain program, and the in-hand efficacy precedent there is **paw edema** (carrageenan/CFA/formalin, Hargreaves and von Frey) — the model this paper cut. GD-CBD appears in that document only as an open question in a margin comment ("Include GD-CBD in flank incision as well?"). So if any sentence invokes prior lab efficacy precedent for a dendrimer-drug conjugate in pain, the underlying data is GD-Ketorolac in paw edema, not GD-CBD in incision — don't let the two blur. That outline also contains no characterization data at all, so it is not a source for any physicochemical number.
+
+19a. **Batch dependence is the paper's central scientific risk and the outline has no sentence on it.** Three independent records say the same thing. The batch history: Batch 1 (Cayman) "fully characterized, looks good; worked in vivo"; Batch 2 (Dalton) "failed in vivo"; Batch 3 (Cayman vial #1) "failed in vivo," with the note "made oxidized, but not at the time of reaction, leads to HU-331"; Batch 4 (Cayman vial #2) is the current material. The internal framing of the program is "discovery cohort worked; later cohorts didn't reproduce it; **batch-dependence is the open problem**." And the PI's own reading of why — "I think it is the conjugate" — points at the material rather than the model or the method. Two drafting consequences. First, the paper's replication claim rests on one independent preparation (§2.2) against a documented history of preparations that failed, so the limitation paragraph has to say what varied and what is controlled for it, not just "n is small." Second, the mechanism is identified and testable: **HU-331, the oxidation product, is indistinguishable from CBD by NMR** because of a resonance form (the same applies to THC), so NMR purity alone cannot establish that a batch is good — and HU-331 is known to form during storage, not only at synthesis. That is why starting-material LC-MS matters (no dendrimer present at that step) and why the QC claim in Methods must name the method that can actually see HU-331, with the honest caveat that vial #1 has aged since use, so a positive result on it is suggestive rather than proof. Analytical status, stated plainly: mass, NMR and HPLC have been tried; HPLC "may work," and the recorded result was peaks not resolving.
 19b. Whether to disclose the failed batches, and at what level of detail, is a framing decision — the kind of thing a reviewer rewards and a scoop-conscious lab may not want in print. It is also the question nobody has a prepared answer to: if asked whether other batches or doses were tested, there is no answer written into any plan. Table S1's batch history is where it would live. Flagging, not deciding.
 
 ### 4.5 Future Directions
 
-16a. Two corrections to the forward path. (i) Name the specific seizure models — temporal lobe epilepsy, or a Dravet-type model — rather than leaving the epilepsy half generic; the delayed-therapy groups already in hand are destined for that work. (ii) Drop or soften "IND-enabling path." The ceiling on forward claims is explicit: "We have provided the justification that we have a compound that works well. That's all we can do now." An IND-enabling claim is larger than that supports, and it is the kind of sentence a reviewer reads as overreach.
-17. Chronic pain modalities, other indications for the platform, mechanistic follow-up (HT-22/microglia as a bridge), dose-response.
+**DRAFT NOW**
+
+1. Name the specific seizure models — temporal lobe epilepsy, or a Dravet-type model — rather than leaving the epilepsy half generic. The delayed-therapy groups already in hand are destined for that work.
+2. Chronic pain modalities, other indications for the platform, mechanistic follow-up (HT-22/microglia as a bridge), and dose-response.
+3. **Drop or soften "IND-enabling path."** The ceiling on forward claims is explicit: "We have provided the justification that we have a compound that works well. That's all we can do now." An IND-enabling claim is larger than that supports, and it is the kind of sentence a reviewer reads as overreach.
+
+**GRANT TEXT TO ADAPT**
+
+- The grant's Aim 3 plans are the nearest content and are all forward-looking, so **ADAPT as one-line directions only**: a chronic constriction-injury arm with "Mechanical allodynia will be assessed over 28 days," and a "dose response study (3, 15, 45 mg/kg) in acute PI."
+- Its framing word is "development-ready," which works against item 3. Take the content, not the register.
 
 ---
 
 ## 5. Conclusions
-18. One paragraph: (1) GD-CBD overcomes CBD's two real limitations (solubility, modest CB2 potency) in one conjugate; (2) demonstrated in two independent acute-injury models; (3) novel contribution = CB2-targeted delivery platform, not a pain-specific claim.
+
+**DRAFT NOW**
+
+1. One paragraph, three beats: GD-CBD overcomes CBD's two real limitations (solubility, modest CB2 potency) in one conjugate; demonstrated in two independent acute-injury models; and the novel contribution is a **CB2-targeted delivery platform**, not a pain-specific claim.
+
+**Nothing in either grant version is reusable here** — its closing claims are all significance inflation.
 
 ## References
 19. 30-50 refs typical. Populate from the literature-check findings on file (free-CBD dose-response inverted-U; estrous-phase dependence; no published dendrimer-CBD pain paper; no published DRG biodistribution for glucose dendrimers) plus the comparator papers in hand (Sharma 2024, Sah 2023, Gusdon 2022, Porterfield/Sharma 2023, all in `literature/comparator_papers/`) and whatever else gets sent.
@@ -540,105 +693,159 @@ Existing figure numbers are preserved deliberately — not renumbered, because F
 
 **One ordering decision, flagged not taken:** as numbered, epilepsy (Fig 3) precedes the pain efficacy result (Fig 4), which inverts the paper's own emphasis — §3.3 is the central result and the epilepsy data is a second worked example. Either renumber so pain efficacy is Fig 3, or keep the order and let the Results text carry the emphasis.
 
+Existing figure numbers are preserved deliberately — not renumbered — because Fig 3 is the collaborator's own 8-panel and Fig 5 is a recorded cut. The standing instruction is to leave numbering alone until the figure set stops changing.
+
 ### Fig 1 — Synthesis and characterization of GD-CBD
-1. Panel a: the real CuAAC synthesis scheme, GD2-acetylene + CBD-PEG4-azide to GD-CBD, drawn with the acetylene handle count and the drug-arm count labelled **separately** (the precedent papers conflate these — §2.1 item 3b).
-2. Panel b: 1H NMR of the final conjugate with the integration pair used for loading, annotated so [11 wt%] is reconstructable from the figure itself.
-3. Panel c: analytical HPLC trace, purity [%] and retention time [min] printed on the panel.
-4. Panel d: MALDI-TOF of the final conjugate, calculated-vs-found masses printed — the element the two GD-Ket papers omit entirely, so a cheap differentiator.
-5. Panel e: CUT (recorded decision, retained here so the lettering is not silently reused).
-6. Panel f: DLS size distribution with PDI, stating the distribution type and the measurement concentration on the panel.
-7. Panel g: zeta potential, with concentration, medium and pH on the panel.
-8. Panel h: release kinetics over the full multi-day window — conditional on the Batch 4 curve existing (§2.1 item 5); if it does not, this panel does not exist and the multi-day release claim has no figure behind it.
-9. Microsomal stability has no home yet: either a panel i here or a panel in Fig 2. Decide once the assay exists (§2.0a); do not let it sit unplaced through drafting.
+
+**PANELS**
+
+- **a** — the real CuAAC synthesis scheme, GD2-acetylene + CBD-PEG4-azide to GD-CBD, drawn with the acetylation chemistry as the chemist actually ran it.
+- **b** — 1H NMR of the final conjugate with the integration pair used for loading, annotated so [11 wt%] is readable off the panel.
+- **c** — analytical HPLC trace, purity [%] and retention time [min] printed on the panel.
+- **d** — MALDI-TOF of the final conjugate, calculated-vs-found masses printed. This is the element both GD precedent papers omit, so it is a cheap differentiator.
+- **e** — CUT (recorded decision, kept here so the lettering is not silently reused).
+- **f** — DLS size distribution with PDI, stating the distribution type and the measurement concentration.
+- **g** — zeta potential, with concentration, medium and pH on the panel.
+- **h** — release kinetics over the full multi-day window. Conditional on the Batch 4 curve existing (§3.1).
+
+**DECIDE**
+
+- **Microsomal stability has no home yet** — either a panel i here or a panel in Fig 2. Decide once the assay exists (§2.0a).
 
 ### Fig 2 — In vitro: CB2 engagement and cellular uptake, two cell systems
-9a. The CB2-overexpression showing has a deliberate low-effort ceiling: images plus a more/less statement are sufficient — "don't like try to quantify or do too much, just show like an image and say it's more, it's less, that's good enough." That ceiling was set for CB2 overexpression specifically, so §3.5 item 15's "IHC quantification" plan needs reconciling with it.
-10. Panel a: CB2 dose-response, GD-CBD vs free CBD, in [microglia]; the x-axis label must state the basis — conjugate or CBD-equivalent — because that is the claim, not a detail (§1.2 item 6c).
-11. Panel b: the same in [HT-22], since §2.0 commits to two systems rather than one.
-12. Panel c: binding and functional readouts plotted as **separate panels or separate axes, never merged** — Liyanage 2027 reported a functional potency gain as a binding-affinity gain, the exact error available to us (§1.2 item 6d).
-13. Panel d: cellular uptake, GD-CBD vs free CBD, with a non-glucosylated or vehicle-dendrimer comparator if one exists; if none does, say so in the caption rather than letting the panel imply specificity.
-14. The CB2-overexpression cross-model panel stays unnumbered and provisional: as of the last check none of those stains or blots had been run, so this is a placeholder for an experiment, not for a result (§1.3 item 9).
+
+**PANELS**
+
+- **a** — CB2 dose-response, GD-CBD vs free CBD, in [microglia]. The x-axis label must state the basis, conjugate or CBD-equivalent, because that is the claim, not a detail (§1.2).
+- **b** — the same in [HT-22], since §2.0 commits to two systems rather than one.
+- **c** — binding and functional readouts plotted as **separate panels or separate axes, never merged**. Liyanage 2027 reported a functional potency gain as a binding-affinity gain, which is the exact error available to us (§1.2).
+- **d** — cellular uptake, GD-CBD vs free CBD, with a non-glucosylated or vehicle-dendrimer comparator if one exists. If none does, say so in the caption rather than letting the panel imply specificity.
+- **unnumbered, provisional** — the CB2-overexpression cross-model panel. As of the last check none of those stains or blots had been run, so this is a placeholder for an experiment, not for a result (§1.3).
+
+**CONSTRAINT ON THE CB2 PANEL**
+
+- It has a deliberate low-effort ceiling: images plus a more/less statement are sufficient — "don't like try to quantify or do too much, just show like an image and say it's more, it's less, that's good enough." That ceiling was set for CB2 overexpression specifically, so §3.5's IHC-quantification plan needs reconciling with it rather than quietly contradicting it.
+
+**DECIDE**
+
+- **The in vitro efficacy / cytokine readout has no panel here at all.** Cutting the old Fig 5 was justified by folding cytokines into this figure, and the fold never happened, so a Results item has no figure home (§3.0). Add the panel or cut the Results item.
+- Whether uptake is shown in the three named cell types the October plan had (healthy and injured neurons, microglia) or collapsed into the single generic panel d. The healthy-vs-injured neuron comparison has no counterpart now and no recorded cut.
 
 ### Fig 3 — Status epilepticus (collaborator's data, their 8-panel as supplied)
-15. Keep the collaborator's panel structure and lettering intact; do not re-cut their figure.
-16. Caption must carry species and sex explicitly — their protocol is mouse while the pain work is rat, and §4.4 item 13 already flags the cross-species read (§2.x items 8 and 10).
-17. n is not final; the caption needs real per-group n before submission, not a range.
+
+**PANELS**
+
+- Keep the collaborator's panel structure and lettering intact; do not re-cut their figure.
+
+**CAPTION REQUIREMENTS**
+
+- Species and sex explicitly — their protocol is mouse while the pain work is rat, and §4.4 already flags the cross-species read (§2.x).
+- Real per-group n before submission, not a range. n is not final.
+- The definition of "generalized" must match theirs — stages 3-4 on their own slide, against the stages 3-6 this outline had carried (§2.x).
 
 ### Fig 4 — GD-CBD efficacy in flank incision (the paper's central result)
-18. Panel a: von Frey threshold over the full timecourse, GD-CBD vs vehicle vs free CBD, [n per group], baseline at left.
-19. Panel b: the primary endpoint itself — per-animal AUC [24-168 h] as % of baseline, plotted as individual points with the group summary, not as bars alone.
-20. Panel c: the replication cohort shown as its own stratum, so the pooled result and the per-cohort results are both visible (§2.6 items 27-28).
-21. Panel d: ropivacaine positive control, establishing assay sensitivity.
-22. Panel g: per-animal recovery slope — method still open (§2.6 item 29), so this is a placeholder whose shape depends on that decision; do not design it further until the method is fixed.
-23. Statistics annotation convention for this figure: state the test, the sidedness and the n in the caption, and plot individual animals throughout — at [4 vs 3] animals, individual points are the honest presentation and a bar chart is not.
-24. The caption may claim a difference from vehicle. It may not claim dose-response, since a single dose was tested (§2.1 item 7).
-24-wh. Two panels from the October plan are missing from a-d/g with **no cut recorded anywhere**, unlike Fig 1e and Fig 5 which carry explicit cut markers: **periwound histology (H&E with injury quantification)** and **gross wound images**. The H&E survives only as Results prose in §3.5; gross images appear nowhere in the outline. They carried a specific framing line that is also absent — **"reduced hypersensitivity without affecting wound healing"** — which is a safety-of-healing claim, not an efficacy claim, and it is the one thing those panels are for. The work was described as in progress and nearly complete. Either restore the panels with that framing, or record the cut; silent attrition is the one outcome to avoid, because item 24 currently constrains the caption to "a difference from vehicle" and never mentions healing at all.
+
+**PANELS**
+
+- **a** — von Frey threshold over the full timecourse, GD-CBD vs vehicle vs free CBD, [n per group], baseline at left.
+- **b** — the primary endpoint itself: per-animal AUC [24-168 h] as % of baseline, plotted as individual points with the group summary, never as bars alone.
+- **c** — the replication cohort as its own stratum, so the pooled result and the per-cohort results are both visible (§2.6).
+- **d** — ropivacaine positive control, establishing assay sensitivity.
+- **g** — per-animal recovery slope. Method still open (§2.6), so this is a placeholder whose shape depends on that decision; do not design it further until the method is fixed.
+
+**CAPTION REQUIREMENTS**
+
+- State the test, the sidedness and the n. Plot individual animals throughout: at [4 vs 3], individual points are the honest presentation and a bar chart is not.
+- The caption may claim a difference from vehicle. It may **not** claim dose-response, since a single dose was tested (§2.1).
+- No number in this figure may trace to the V25 workbook's computed cells (§2.6).
+
+**DECIDE**
+
+- **Two October panels are missing with no cut recorded anywhere** — unlike Fig 1e and Fig 5, which carry explicit cut markers: **periwound histology (H&E with injury quantification)** and **gross wound images**. The H&E survives only as Results prose in §3.5; gross images appear nowhere in the outline. They carried a framing line that is also absent — **"reduced hypersensitivity without affecting wound healing"** — which is a safety-of-healing claim, not an efficacy claim, and is the one thing those panels are for. The work was described as in progress and nearly complete. Restore them with that framing, or record the cut; silent attrition is the outcome to avoid, since the caption requirement above never mentions healing at all.
+- **Forest plot of effect sizes across cohorts** — the status map calls the September framing "directly usable," while it is absent from both §3.3 and this list. Build it or record the cut.
 
 ### Fig F — Formulation (DECIDED IN OCTOBER, NEVER BUILT)
 
-24a. This figure was decided, explicitly and by two people: formulation (solubility and stability) is the lead value of the paper and gets **its own figure and its own section**. The instructions were emphatic — "dendrimer conjugation significantly improves the formulation," "do not underplay," "we often don't do this for other drugs," "get out the words that conjugation improves solubility" — and Sujatha's reason was audience: the medical community will be most excited by this, so play it up. Nothing since has overturned it; the November framing reinforced it ("better formulated and more soluble"). It is absent from the figure list entirely.
-24b. Panel 1: amount that dissolves in water and in saline, free CBD vs GD-CBD, with the method and the basis stated on the panel (§3.1 item 0b).
-24c. Panel 2: stability in solution at room temperature over time, free CBD vs GD-CBD. The key message to make the figure say: **saline-soluble and stable in solution, where CBD itself is neither.** This was proposed as new work and described as simple; nobody is assigned to it.
-24d. Figure number is a choice, not a given: the Fig 5 slot is vacant (recorded cut) and a formulation figure would sit naturally after Fig 1's characterization. Do not renumber the whole set to place it — the standing instruction is to leave numbering alone until the figure set stops changing.
-24e. If no measured value exists, this figure cannot be built and the paper's second pillar rests on a grant specification (§1.2 item 5b, §3.1 item 0a). That is the thing to put in front of Sujatha first, ahead of everything else in this outline.
+**WHY THIS FIGURE EXISTS**
+
+- It was decided explicitly and by two people: formulation (solubility and stability) is the lead value of the paper and gets **its own figure and its own section**. The instructions were emphatic — "dendrimer conjugation significantly improves the formulation," "do not underplay," "we often don't do this for other drugs," "get out the words that conjugation improves solubility" — and Sujatha's reason was audience: the medical community will be most excited by this, so play it up. Nothing since has overturned it, and the November framing reinforced it ("better formulated and more soluble"). It is absent from the figure list entirely.
+
+**PANELS**
+
+- **1** — amount that dissolves in water and in saline, free CBD vs GD-CBD, with the method and the basis stated on the panel (§3.1).
+- **2** — stability in solution at room temperature over time, free CBD vs GD-CBD. The message the figure must carry: **saline-soluble and stable in solution, where CBD itself is neither.** Proposed as new work, described as simple, nobody assigned.
+
+**DECIDE**
+
+- **Does a measured value exist?** If not, this figure cannot be built and the paper's second pillar rests on a grant specification (§1.2, §3.1). **This is the first thing to put in front of Sujatha, ahead of everything else in this outline.**
+- Figure number. The Fig 5 slot is vacant (recorded cut) and a formulation figure would sit naturally after Fig 1's characterization — but do not renumber the whole set to place it.
 
 ### Fig 6 — Biodistribution (ON HOLD)
-25. Blocked on two things, neither a drafting decision: whether the n=3 sections and the no-dendrimer control physically exist (§2.3 item 25), and which tissue is the subject.
-26. Whichever tissue it is, the design is representative cryosections plus the no-dendrimer negative control, qualitative, no quantification.
-27. Panel structure placeholder: target tissue and negative control side by side, at matched exposure, with the probe named in the caption.
-28. The probe's identity must be settled before this figure is built — GD-Cy5 or Cy5-GD-CBD. Three precedent papers all labelled the drug conjugate rather than bare dendrimer (§2.3 item 25e), so whichever ours is, the caption states it explicitly.
-28a. Three sub-comparisons from the October distribution plan are gone with no cut recorded: **periwound area, ipsilateral vs contralateral**; **spinal cord**; and **peripheral nerves**. The November settlement narrowed this figure to DRG neurons and glia, qualitative, n=3, and the posture of "this is done, I don't want to add to it" covers the spirit of the narrowing — but the ipsi-vs-contra periwound comparison is worth a second look before it goes, because it was the cheapest internal control in the whole design and the one comparison that uses tissue already collected. Record the decision either way.
-29. Hard constraint on the caption: this figure supports **localization only, never selectivity or targeting** (§2.3 item 25a). No whole-body comparison exists, so no comparative word may appear.
+
+**PANELS**
+
+- Representative cryosections, qualitative, no quantification: target tissue and no-dendrimer negative control side by side, at matched exposure, with the probe named in the caption.
+
+**CAPTION REQUIREMENTS**
+
+- **Localization only, never selectivity or targeting** (§2.3). No whole-body comparison exists, so no comparative word may appear.
+- The probe named explicitly, whichever it is. Three precedent papers all labelled the drug conjugate rather than bare dendrimer (§2.3).
+
+**BLOCKED**
+
+- Whether the n=3 sections and the no-dendrimer control physically exist (§2.3).
+- Which tissue is the subject.
+- The probe's identity — GD-Cy5 or Cy5-GD-CBD.
+- Three October sub-comparisons gone with no cut recorded: periwound ipsilateral vs contralateral, spinal cord, peripheral nerves (§2.3).
 
 ### Table 1 — Physicochemical characterization of GD-CBD
-30. One row per property: loading (both wt% and molecules per dendrimer), size, PDI, zeta, purity, MW, generation and surface.
-31. Carry the columns the precedent papers all omit, which is precisely why ours should have them: units, measurement concentration, medium/buffer, pH, n, dispersion, and the method used for that row. Liyanage's equivalent table has none of these (§2.1 item 3a).
-32. State the MW method explicitly; the precedent tables leave it unstated and one of them prints two different MWs for the same conjugate.
+
+- One row per property: loading (both wt% and molecules per dendrimer), size, PDI, zeta, purity, MW, generation and surface.
+- Carry the columns the precedent papers all omit, which is precisely why ours should have them: units, measurement concentration, medium, pH, n, dispersion, and method per row.
+- State the MW method explicitly. The precedent tables leave it unstated, and one of them prints two different MWs for the same conjugate (§2.1).
 
 ### Table S1 — Batch history
-33. V12 / V13 / V20-partial / V25, with the partial-disclosure scope stated as a deliberate decision rather than left looking like an omission (§4.4 item 14).
-34. V13 has no free-CBD arm — the table must make that visible rather than letting a reader assume a uniform design across batches.
+
+- V12 / V13 / V20-partial / V25, with the partial-disclosure scope stated as a deliberate decision rather than left to look like completeness.
+- V13 has no free-CBD arm — the table must make that visible rather than letting a reader assume a uniform three-arm design.
+- **DECIDE**: whether the failed batches appear here. Batch 2 and Batch 3 both failed in vivo, and this table is where that history would live (§4.4).
 
 ### Figure-wide conventions
+
 34a. Figure quality is an explicit standard with a named exemplar: "those graphs are ugly, okay? You're not going to make those," and "We need to have good-looking images," with **Lin Peng's papers** as the exemplar, chosen purely for presentation ("it's only to see how the pictures are going to look"). Pull two or three of those figures and match their conventions before building any panel.
 34b. Ask whether Gokul's computational modeling of how CBD binds the receptor intracellularly exists and can be included: "Gokul had done a modeling to show how the CBD will intracellularly bind to the receptor... we can maybe put that in, I can ask him." It is the only planned answer to the obvious reviewer question about how an internalized conjugate reaches a cytoplasmic-side binding site. If included, carry the ceiling on it: "this is also not direct evidence, this is simulation, that is it."
-34c. Figure 2 in the September numbering was an **experimental timeline schematic** — surgery, treatment and assessment schedule. That slot was reassigned to in vitro and the schematic needs a home. Given that §2.2 item 16 describes an irregular, cohort-varying timepoint grid, this is the figure a reader will most want.
+34c. Figure 2 in the September numbering was an **experimental timeline schematic** — surgery, treatment and assessment schedule. That slot was reassigned to in vitro and the schematic needs a home. Given that §2.2 describes an irregular, cohort-varying timepoint grid, this is the figure a reader will most want.
 34d. Three further table/figure items currently absent with no cut recorded: Fig 1's key physicochemical properties table (largely covered by the new Table 1 — confirm nothing is lost), **Table: Animal Demographics and Baseline Data**, and **Table: Statistical Summary of Treatment Effects**. Decide each explicitly rather than letting them stay absent by default.
 34e. Retrieve the September outline's **Supplementary Materials** list and decide what carries over. Also **keywords**: September gives cannabidiol, dendrimer, postoperative pain; June adds nanoparticle drug delivery. Under a CB2-first reframing the keyword list is a substantive choice, not boilerplate.
-35. Lock every in-text callout against its own caption before submission; both GD-Ket papers misnumber their own panels and one supplement numbers the same table two ways.
-36. Pick one dispersion convention per experiment type and state it — SD or SEM — rather than mixing, and say which in every caption (§2.6 item 32).
-
----
-
 ## Open items
 
 Items marked (PI) are hers, or hers and the author's; items marked (data) are answerable from records that exist.
 
-- (PI) **Formulation figure and section** — decided in October, never built, no measured value known to exist. If none exists, the paper's lead value proposition has no data behind it. Figures item 24a-24e, §3.1 items 0a-0b. **This is now the first item to raise**, ahead of the others.
-- (PI) **The in vitro efficacy/cytokine panel has no figure home.** Cutting the old Fig 5 was justified by folding cytokines into the in vitro figure; the fold never happened. Either add the panel or cut the Results item. §3.0 item 3a.
-- (PI) **Disclosure of the failed batches** — whether Batch 2 and Batch 3's in vivo failures appear in Table S1 and the limitations, and in what detail. §4.4 items 19a-19b.
-- (PI) **The "generalized seizure" definition** — stages 3-4 per the collaborator's own slide, stages 3-6 as this outline has carried it. Theirs governs; ask. §2.x item 6a.
-- (NOT OPEN, action instead) ~~The exclusion rule~~ — it exists, prespecified and dated 2026-11-03, in the publication plan. It needs transcribing into Methods with its date, plus a statement of whether any exclusion was actually taken. §2.6 items 28a-28b.
-- (PI) **Does a measured solubility value exist?** If not, the formulation pillar of the paper's claim has no data. §3.1 items 0a-0b.
-- (PI) **Is the seizure conditional satisfied?** §3.6 item 0b.
+- (PI) **Formulation figure and section** — decided in October, never built, no measured value known to exist. If none exists, the paper's lead value proposition has no data behind it. Fig F, §3.1. **This is now the first item to raise**, ahead of the others.
+- (PI) **The in vitro efficacy/cytokine panel has no figure home.** Cutting the old Fig 5 was justified by folding cytokines into the in vitro figure; the fold never happened. Either add the panel or cut the Results item. §3.0.
+- (PI) **Disclosure of the failed batches** — whether Batch 2 and Batch 3's in vivo failures appear in Table S1 and the limitations, and in what detail. §4.4.
+- (PI) **The "generalized seizure" definition** — stages 3-4 per the collaborator's own slide, stages 3-6 as this outline has carried it. Theirs governs; ask. §2.x.
+- (NOT OPEN, action instead) ~~The exclusion rule~~ — it exists, prespecified and dated 2026-11-03, in the publication plan. It needs transcribing into Methods with its date, plus a statement of whether any exclusion was actually taken. §2.6.
+- (PI) **Does a measured solubility value exist?** If not, the formulation pillar of the paper's claim has no data. §3.1.
+- (PI) **Is the seizure conditional satisfied?** §3.6.
 - (PI) **Gokul's modeling figure** — offered, no outcome recorded. Figures item 34b.
-- (PI) Secondary slope method: two-point vs regression. §2.6 item 29.
-- (PI) Dispersion convention for this paper's plots. §2.6 item 30e.
-- (PI) Vehicle composition (free CBD/vehicle). §2.1 items 6, 6-note.
-- (PI) IHC injury marker — CD68 suggested, alternates Iba1 and MPO. §2.2 item 21.
-- (PI) Biodistribution tissue. §2.3 item 25, Figures item 25.
-- (PI) Title/framing: CB2-first, and the §4.3 item 6 lead-with-pain vs lead-with-platform choice.
-- (data) **Was the AUC computed per animal or as the area of the group mean?** Read it from the Prism file. §2.6 item 25c.
-- (data) **Were the extra CB2 concentration points actually run?** Both outline documents report this as done; nothing confirms it. §3.0 item 6.
-- (SETTLED from raw data) ~~Baseline window: 2 days or 3?~~ — **three** pre-surgery readings, at -73.5, -49.5 and -25.5 h. Both the September outline and the plan say two days; the raw V25 thresholds say three. §2.2 item 16-baseline.
-- (data) **Free-CBD arm n, and whether V20 belongs in the pool.** Three documents disagree: this outline says V25 free CBD n=2 and pools V12/V20/V25, while the cohort record gives free CBD n=3 for both V12 and the new cohort and lists **no V20 at all**; the pooled slope panel was built as GD-CBD n=6, CBD n=3, vehicle n=4, again with no V20. Read it off the cohort record and the raw files, not off any summary. §2.2 items 12-13, §3.3 item 12.
+- (PI) Secondary slope method: two-point vs regression. §2.6.
+- (PI) Dispersion convention for this paper's plots. §2.6.
+- (PI) Vehicle composition (free CBD/vehicle). §2.1, 6-note.
+- (PI) IHC injury marker — CD68 suggested, alternates Iba1 and MPO. §2.2.
+- (PI) Biodistribution tissue. §2.3, Figures item 25.
+- (PI) Title/framing: CB2-first, and the §4.3 lead-with-pain vs lead-with-platform choice.
+- (data) **Was the AUC computed per animal or as the area of the group mean?** Read it from the Prism file. §2.6.
+- (data) **Were the extra CB2 concentration points actually run?** Both outline documents report this as done; nothing confirms it. §3.0.
+- (SETTLED from raw data) ~~Baseline window: 2 days or 3?~~ — **three** pre-surgery readings, at -73.5, -49.5 and -25.5 h. Both the September outline and the plan say two days; the raw V25 thresholds say three. §2.2.
+- (data) **Free-CBD arm n, and whether V20 belongs in the pool.** Three documents disagree: this outline says V25 free CBD n=2 and pools V12/V20/V25, while the cohort record gives free CBD n=3 for both V12 and the new cohort and lists **no V20 at all**; the pooled slope panel was built as GD-CBD n=6, CBD n=3, vehicle n=4, again with no V20. Read it off the cohort record and the raw files, not off any summary. §2.2, §3.3.
 - (data) **Does any GD-CBD in vitro data exist in retrievable form?** The repo's `data/` holds von Frey material only — no CB2 dose-response, no cytokine, no solubility, no release, no DLS/zeta/NMR files anywhere. Everything in §2.0, §3.0 and §3.1 is currently sourced from meeting records rather than from data in hand. Nobody has searched the lab's own drives for it.
-- (data) **The cohort-specific von Frey ceiling** for the censoring sensitivity analysis — 447 in the 2024-2025 cohorts, 282 in the 2026 cohorts. Not one global constant. §2.6 item 29c.
-- (lab) **Why has the CB2 binding not been "perfect"?** Sujatha's question, assigned to Narendra in October, never recorded as answered. The November narrowing to CB2-only and to more concentration points on the existing functional curve is a practical response but not an answer. §3.1 item 2a.
+- (data) **The cohort-specific von Frey ceiling** for the censoring sensitivity analysis — 447 in the 2024-2025 cohorts, 282 in the 2026 cohorts. Not one global constant. §2.6.
+- (lab) **Why has the CB2 binding not been "perfect"?** Sujatha's question, assigned to Narendra in October, never recorded as answered. The November narrowing to CB2-only and to more concentration points on the existing functional curve is a practical response but not an answer. §3.1.
 - (lab) **Preeti's flash-frozen brains** — a targeted 48 h microdissected inflammation readout was called "not a bad idea" and left unassigned. The outline carries no trace of the assay. Decide in or out; it is the only remaining use for that tissue.
-- (data) Whether Javier's saline animals are shared across papers. Bears on §2.2 item 13's pooling and on the vehicle arm's provenance.
-- (data) The tissue-collection table, which settles §2.3 item 25. §2.2 item 19c.
-- Resolved: ropivacaine dose (200 uL/side, 400 uL total — §2.2 item 18).
+- (data) Whether Javier's saline animals are shared across papers. Bears on §2.2's pooling and on the vehicle arm's provenance.
+- (data) The tissue-collection table, which settles §2.3. §2.2.
+- Resolved: ropivacaine dose (200 uL/side, 400 uL total — §2.2).
 - Outstanding instruction with no home in any plan: "We could probably dump all of this data into the grant. If you can give me whatever is there or give it to Kunal... I think this will strengthen the grant."
 
 ## Housekeeping
@@ -647,7 +854,7 @@ Items marked (PI) are hers, or hers and the author's; items marked (data) are an
 - **Lock this paper's figure callouts against its captions before submission** rather than inheriting the precedent papers' habit (GD-Ket Theranostics §2.1 cites fig. 1e/f/g for size-zeta/IC50/release while its caption lettering runs e=zeta, f=size, g=NMDAR, h=release; Fig 5 has the same drift).
 - **Two source files in hand are web print-outs, not documents.** `Kale_glucose-dendrimer-creatine-neuronal-delivery_2026.pdf` is a Springer paywall landing page (abstract and references only, no Methods/Results/figures). `EP4577246A1_dendrimer-antidepressant-conjugates.pdf` is a Google Patents HTML print-out in which every table is empty — heading only, zero rows, not captured as images either (Tables 1-5: GD2 physicochemical properties, per-conjugate loading, per-conjugate solubility, and the full binding panel) — and which dropped the "Example 3" heading, so body content is missing too. Both were previously cited for values they do not contain. To close them: the official EPO/Espacenet PDF of EP4577246A1 (or its US family member), and JHU access or a PMC deposit for doi 10.1007/s40883-025-00500-2 (NIH-funded under R01NS093416, so a public-access manuscript should appear).
 - **Still needing a direct read at resolution:** Liyanage 2027's Fig 6b and Table S1 (spinal-cord value; characterization absent from its main text).
-- **`sources/cbd_pain_r01_proposal.md` is not a faithful conversion of v17 and should stop being treated as one.** It is a lossy paraphrase of an intermediate draft and omits both of v17's load-bearing factual statements — the "5% acetonitrile (ACN)/saline" vehicle sentence (§2.1 item 6-note) and the "All studies include both sexes" design statement (§4.4 item 10). It is already being used in this repo as a source for background numbers, which is how an omitted vehicle sentence becomes a drafted Methods error. Either re-derive it from the v17 PDF or annotate it as unversioned paraphrase; until then cite the PDF, not the markdown. The repo also has the v17 .docx with EndNote fields if a citation list is needed.
+- **`sources/cbd_pain_r01_proposal.md` is not a faithful conversion of v17 and should stop being treated as one.** It is a lossy paraphrase of an intermediate draft and omits both of v17's load-bearing factual statements — the "5% acetonitrile (ACN)/saline" vehicle sentence (§2.1) and the "All studies include both sexes" design statement (§4.4). It is already being used in this repo as a source for background numbers, which is how an omitted vehicle sentence becomes a drafted Methods error. Either re-derive it from the v17 PDF or annotate it as unversioned paraphrase; until then cite the PDF, not the markdown. The repo also has the v17 .docx with EndNote fields if a citation list is needed.
 
 ---
 
